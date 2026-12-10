@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -73,14 +73,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-ba8f7c244c1f50cbf6c6a3aa3874339a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-8a6c6d3613ab290d596ef53e5f3d5925.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -141,7 +142,7 @@ window.Quarto = {
 
 </head>
 
-<body class="quarto-light">
+<body class="quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
 <!-- content -->
@@ -149,11 +150,13 @@ window.Quarto = {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">Inhalt</h2>
    
   <ul>
-  <li><a href="#einführung" id="toc-einführung" class="nav-link active" data-scroll-target="#einführung">Einführung</a>
+  <li><a href="#biometrie-i" id="toc-biometrie-i" class="nav-link active" data-scroll-target="#biometrie-i">Biometrie I</a>
+  <ul class="collapse">
+  <li><a href="#einführung" id="toc-einführung" class="nav-link" data-scroll-target="#einführung">Einführung</a>
   <ul class="collapse">
   <li><a href="#relevante-journals" id="toc-relevante-journals" class="nav-link" data-scroll-target="#relevante-journals">Relevante Journals</a></li>
   <li><a href="#modellierung-in-der-biostatistik" id="toc-modellierung-in-der-biostatistik" class="nav-link" data-scroll-target="#modellierung-in-der-biostatistik">Modellierung in der Biostatistik</a></li>
@@ -237,11 +240,40 @@ window.Quarto = {
   <li><a href="#allgemeiner-workflow" id="toc-allgemeiner-workflow" class="nav-link" data-scroll-target="#allgemeiner-workflow">Allgemeiner Workflow</a></li>
   </ul></li>
   <li><a href="#übungen" id="toc-übungen" class="nav-link" data-scroll-target="#übungen">Übungen</a></li>
+  </ul></li>
+  <li><a href="#datenmanagement-i" id="toc-datenmanagement-i" class="nav-link" data-scroll-target="#datenmanagement-i">Datenmanagement I</a>
+  <ul class="collapse">
+  <li><a href="#was-ist-klinische-datenmanagement" id="toc-was-ist-klinische-datenmanagement" class="nav-link" data-scroll-target="#was-ist-klinische-datenmanagement">Was ist klinische Datenmanagement?</a>
+  <ul class="collapse">
+  <li><a href="#klinische-studien" id="toc-klinische-studien" class="nav-link" data-scroll-target="#klinische-studien">Klinische Studien</a></li>
+  <li><a href="#die-vuca-welt" id="toc-die-vuca-welt" class="nav-link" data-scroll-target="#die-vuca-welt">Die VUCA-Welt</a></li>
+  <li><a href="#planung-der-klinischen-datenmanagementaktivitäten" id="toc-planung-der-klinischen-datenmanagementaktivitäten" class="nav-link" data-scroll-target="#planung-der-klinischen-datenmanagementaktivitäten">Planung der klinischen Datenmanagementaktivitäten</a></li>
+  <li><a href="#datenmanagement-heute" id="toc-datenmanagement-heute" class="nav-link" data-scroll-target="#datenmanagement-heute">Datenmanagement heute</a></li>
+  <li><a href="#herausforderungen-bei-dct" id="toc-herausforderungen-bei-dct" class="nav-link" data-scroll-target="#herausforderungen-bei-dct">Herausforderungen bei DCT</a></li>
+  </ul></li>
+  <li><a href="#crfs-in-der-praxis" id="toc-crfs-in-der-praxis" class="nav-link" data-scroll-target="#crfs-in-der-praxis">CRFs in der Praxis</a>
+  <ul class="collapse">
+  <li><a href="#erforderliche-daten" id="toc-erforderliche-daten" class="nav-link" data-scroll-target="#erforderliche-daten">Erforderliche Daten</a></li>
+  <li><a href="#crf-design" id="toc-crf-design" class="nav-link" data-scroll-target="#crf-design">CRF-Design</a></li>
+  <li><a href="#crf-review" id="toc-crf-review" class="nav-link" data-scroll-target="#crf-review">CRF-Review</a></li>
+  <li><a href="#crf-änderungen" id="toc-crf-änderungen" class="nav-link" data-scroll-target="#crf-änderungen">CRF-Änderungen</a></li>
+  </ul></li>
+  <li><a href="#systeme-zur-datenerfassung" id="toc-systeme-zur-datenerfassung" class="nav-link" data-scroll-target="#systeme-zur-datenerfassung">Systeme zur Datenerfassung</a>
+  <ul class="collapse">
+  <li><a href="#geeignete-systeme" id="toc-geeignete-systeme" class="nav-link" data-scroll-target="#geeignete-systeme">Geeignete Systeme</a></li>
+  <li><a href="#anforderungen-an-electronic-data-capture-edc-systeme" id="toc-anforderungen-an-electronic-data-capture-edc-systeme" class="nav-link" data-scroll-target="#anforderungen-an-electronic-data-capture-edc-systeme">Anforderungen an electronic data capture (EDC)-Systeme</a></li>
+  <li><a href="#regulatorische-anforderungen" id="toc-regulatorische-anforderungen" class="nav-link" data-scroll-target="#regulatorische-anforderungen">Regulatorische Anforderungen</a></li>
+  <li><a href="#risiken-für-die-datenintegrität" id="toc-risiken-für-die-datenintegrität" class="nav-link" data-scroll-target="#risiken-für-die-datenintegrität">Risiken für die Datenintegrität</a></li>
+  <li><a href="#computersystemvalidierung" id="toc-computersystemvalidierung" class="nav-link" data-scroll-target="#computersystemvalidierung">Computersystemvalidierung</a></li>
+  <li><a href="#datenschutz" id="toc-datenschutz" class="nav-link" data-scroll-target="#datenschutz">Datenschutz</a></li>
+  <li><a href="#ai-im-kontext-der-pharma-forschung" id="toc-ai-im-kontext-der-pharma-forschung" class="nav-link" data-scroll-target="#ai-im-kontext-der-pharma-forschung">AI im Kontext der Pharma-Forschung</a></li>
+  </ul></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -269,6 +301,8 @@ window.Quarto = {
 </header>
 
 
+<section id="biometrie-i" class="level1">
+<h1>Biometrie I</h1>
 <section id="einführung" class="level2">
 <h2 class="anchored" data-anchor-id="einführung">Einführung</h2>
 <section id="relevante-journals" class="level3">
@@ -1843,8 +1877,312 @@ posterior mean: <span class="math inline">\(0.2 * 0.054 + 0.6*0.946\)</span></p>
 <pre><code>[1] 2.000298</code></pre>
 </div>
 </div>
+</section>
+</section>
+<section id="datenmanagement-i" class="level1">
+<h1>Datenmanagement I</h1>
+<section id="was-ist-klinische-datenmanagement" class="level2">
+<h2 class="anchored" data-anchor-id="was-ist-klinische-datenmanagement">Was ist klinische Datenmanagement?</h2>
+<section id="klinische-studien" class="level3">
+<h3 class="anchored" data-anchor-id="klinische-studien">Klinische Studien</h3>
+<p>Eine klinische Studie ist ein wissenschaftliches Experiment (am Menschen), das nötig ist, um zuverlässig wirksame Medikamente und Medizinprodukte zu entwickeln.</p>
+</section>
+<section id="die-vuca-welt" class="level3">
+<h3 class="anchored" data-anchor-id="die-vuca-welt">Die VUCA-Welt</h3>
+<p><a href="https://de.wikipedia.org/wiki/VUCA">Wikipediea</a></p>
+<ul>
+<li><p>V - Volatility</p></li>
+<li><p>U - Uncertainty</p></li>
+<li><p>C - Complexity</p></li>
+<li><p>A - Ambiguity</p></li>
+</ul>
+</section>
+<section id="planung-der-klinischen-datenmanagementaktivitäten" class="level3">
+<h3 class="anchored" data-anchor-id="planung-der-klinischen-datenmanagementaktivitäten">Planung der klinischen Datenmanagementaktivitäten</h3>
+<ul>
+<li>Prüfplan / Protokoll
+<ul>
+<li>Anforderungen an das Datenmanegement beschreiben</li>
+<li>Screening</li>
+<li>Ein- und Ausschlusskriterien</li>
+<li>Endpunkte</li>
+<li>Schedule of Assessments</li>
+<li>Randomisierung und Verblindung</li>
+<li>Data Austerity</li>
+<li>Quelldaten / Direkterfassung</li>
+</ul></li>
+<li>Data Management Plan (DMP)
+<ul>
+<li>Qualitätsmaßnahmen</li>
+<li>Review und Codierprozesse</li>
+<li>Datentransfers</li>
+<li>Datenbankabschluss</li>
+<li>Archivierung</li>
+</ul></li>
+<li>Case Report Form (CRF)
+<ul>
+<li>Patient ID, Demographie</li>
+<li>Screening</li>
+<li>Wiederholungsvisiten</li>
+<li>(Patienten-)Sicherheit</li>
+<li>Edit Checks</li>
+<li>Schnittstellen</li>
+</ul></li>
+</ul>
+</section>
+<section id="datenmanagement-heute" class="level3">
+<h3 class="anchored" data-anchor-id="datenmanagement-heute">Datenmanagement heute</h3>
+<section id="datenintegrität" class="level4">
+<h4 class="anchored" data-anchor-id="datenintegrität">Datenintegrität</h4>
+<ul>
+<li>Quelldaten</li>
+<li>Eigentum</li>
+<li>Unterschriften</li>
+<li>Datenprozesse</li>
+</ul>
+</section>
+<section id="virtuelle-oder-verteilte-studien-dct" class="level4">
+<h4 class="anchored" data-anchor-id="virtuelle-oder-verteilte-studien-dct">Virtuelle oder verteilte Studien (DCT)</h4>
+<ul>
+<li>Datenerhebung beim Patienten</li>
+<li>Flying Study Nurse</li>
+<li>Daten von Prüfzentren</li>
+<li>Datenschutz</li>
+</ul>
+</section>
+<section id="real-world-data-real-worl-evidence" class="level4">
+<h4 class="anchored" data-anchor-id="real-world-data-real-worl-evidence">Real World Data / Real Worl Evidence</h4>
+<ul>
+<li>Datenbanken</li>
+<li>Daten aus Registern oder Early Access Programmen</li>
+</ul>
+</section>
+<section id="unterschiedlichste-quellen" class="level4">
+<h4 class="anchored" data-anchor-id="unterschiedlichste-quellen">Unterschiedlichste Quellen</h4>
+<ul>
+<li>Wearables, Smart Watches</li>
+<li>Sensoren</li>
+<li>Spezialgeräte</li>
+<li>Speziallabors</li>
+</ul>
+</section>
+<section id="große-datenmengen" class="level4">
+<h4 class="anchored" data-anchor-id="große-datenmengen">Große Datenmengen</h4>
+<ul>
+<li>Screening</li>
+<li>Sequencing</li>
+<li>Devices</li>
+</ul>
+</section>
+</section>
+<section id="herausforderungen-bei-dct" class="level3">
+<h3 class="anchored" data-anchor-id="herausforderungen-bei-dct">Herausforderungen bei DCT</h3>
+<ul>
+<li>Für viele Technologien ungeklärte Rechtslage</li>
+<li>Unklare Anforderungen an Computersystemvalidierung</li>
+<li>Technologien nicht standardisiert</li>
+<li>Akzeptanz und Durchführbarkeit</li>
+</ul>
+</section>
+</section>
+<section id="crfs-in-der-praxis" class="level2">
+<h2 class="anchored" data-anchor-id="crfs-in-der-praxis">CRFs in der Praxis</h2>
+<p><strong>Definition nach ICH E6</strong>: A tool designed to record protocol-required information to be reported by the investigator to the sponsor on each trial participant (see Data Acquisition Tool).</p>
+<ul>
+<li>Neben dem Studienprotokoll ist das CRF das wichtigste Studiendokument</li>
+<li>Alle vom Studienprotokoll geforderten Daten und Informationen müssen im CRF erhoben werden.</li>
+<li>Grundlage der CRF-Entwicklung sollte eine fortgeschrittene / pre-final Version des Protokolls sein.</li>
+<li>Anforderungen an das Studienprotokoll aus Datenmanageemnt-Sicht:
+<ul>
+<li>Angabe / Flowchart der Visiten</li>
+<li>Umfassende Beschreibung der zu erhebenden Daten im Protokoll</li>
+</ul></li>
+</ul>
+<section id="erforderliche-daten" class="level3">
+<h3 class="anchored" data-anchor-id="erforderliche-daten">Erforderliche Daten</h3>
+<ul>
+<li>Demographische Daten</li>
+<li>Anamnese / Risikofaktoren</li>
+<li>Ein- / Ausschlusskriterien</li>
+<li>Durchführung der Intervention</li>
+<li>Produktmängel</li>
+<li>Endpunkte</li>
+<li>Sicherheitsparameter: AEs, SAEs</li>
+<li>Protokollabweichungen</li>
+<li>Studienende / Studienabbruch</li>
+<li>Bereits an CONSORT statement requirements denken!</li>
+</ul>
+</section>
+<section id="crf-design" class="level3">
+<h3 class="anchored" data-anchor-id="crf-design">CRF-Design</h3>
+<ul>
+<li>Einheitliches Layout über alle CRF-Seiten</li>
+<li>Chronologische Abbildung des Studienverlaufs</li>
+<li>Visiten in logische Einheiten / Module unterteilen</li>
+<li>Reihenfolge der Antwortmöglichkeiten identisch</li>
+<li>mögliche natürliche Reihenfolge von Antwortmöglichkeiten beachten (z.B. leicht -&gt; mittel -&gt; schwer)</li>
+<li>Vermeidung von doppelter Verneinung</li>
+<li>Keine redundanten Fragen</li>
+<li>Vermeidung von Freitexten</li>
+<li>Größe der Felder für die entsprechenden Antworten passend gestalten</li>
+<li>Vorgabe von Maßeinheiten / Formaten</li>
+<li>Vermeidung von Abkürzburgen</li>
+<li>Vermeidung von Berechnungen</li>
+<li>Unterschrift des Prüfarztes</li>
+</ul>
+</section>
+<section id="crf-review" class="level3">
+<h3 class="anchored" data-anchor-id="crf-review">CRF-Review</h3>
+<p><strong>Datenmanager</strong></p>
+<ul>
+<li>CRF konsistent mit finaler Protokollversion?</li>
+<li>Freitext nötog?</li>
+<li>Layout konsistent?</li>
+<li>Umsetzbarkeit in Datenbank</li>
+</ul>
+<p><strong>Mediziner</strong></p>
+<p><strong>Biometriker</strong></p>
+<ul>
+<li>primäre und sekundäre Endpunkte konsistent mit dem Protokoll erfasst?</li>
+</ul>
+<p><strong>Praxistest / User Acceptance Test</strong></p>
+<ul>
+<li>Probeausfüllen anhand von Dummy-Daten</li>
+</ul>
+<p><strong>Freigabe</strong></p>
+<ul>
+<li>Durch Studienleitung und verantwortlichem Biometriker</li>
+</ul>
+</section>
+<section id="crf-änderungen" class="level3">
+<h3 class="anchored" data-anchor-id="crf-änderungen">CRF-Änderungen</h3>
+<p>bei:</p>
+<ul>
+<li>Protokoll-Amendment</li>
+<li>Erkennen von fehlenden Angaben im CRF</li>
+</ul>
+</section>
+</section>
+<section id="systeme-zur-datenerfassung" class="level2">
+<h2 class="anchored" data-anchor-id="systeme-zur-datenerfassung">Systeme zur Datenerfassung</h2>
+<section id="geeignete-systeme" class="level3">
+<h3 class="anchored" data-anchor-id="geeignete-systeme">Geeignete Systeme</h3>
+<p>Verantwortlich für Daten heißt:</p>
+<ul>
+<li>Datenintegrität sicherstellen</li>
+<li>Datenflüsse kontrollieren</li>
+<li>Datenschutz beachten</li>
+</ul>
+<p>Beispiele für Systeme:</p>
+<ul>
+<li>CRF</li>
+<li>eCRF und EDC Systeme</li>
+<li>IRT Systeme</li>
+<li>Mobile Geräte und Smartphones</li>
+<li>Telemedizingeräte</li>
+<li>Wearables</li>
+<li>Laborinformationssysteme</li>
+<li>Real World Data</li>
+</ul>
+</section>
+<section id="anforderungen-an-electronic-data-capture-edc-systeme" class="level3">
+<h3 class="anchored" data-anchor-id="anforderungen-an-electronic-data-capture-edc-systeme">Anforderungen an electronic data capture (EDC)-Systeme</h3>
+<p><strong>Grundfunktionalität</strong></p>
+<ul>
+<li>Abbildungen des Patientenfragebogens
+<ul>
+<li>Einmalige Seiten (z.B. SAEs)</li>
+<li>Wiederkehrende Seiten (z.B. Visiten)</li>
+<li>Listenseiten</li>
+</ul></li>
+<li>Abbildung der Datenflüsse
+<ul>
+<li>Dateneingabe</li>
+<li>Überprüfung und Monitoring</li>
+<li>Prüfarztunterschrift</li>
+<li>Export und Transfer</li>
+<li>Codierung</li>
+</ul></li>
+</ul>
+<p><strong>erweiterte Funktionalitäten</strong></p>
+<ul>
+<li>Bibliotheken
+<ul>
+<li>Metadata Repository</li>
+<li>CRF-Bibliotheken</li>
+</ul></li>
+<li>Reporting
+<ul>
+<li>Statusberichte / Dashboards</li>
+<li>Business Intelligence</li>
+</ul></li>
+<li>Integration
+<ul>
+<li>Randomisierung</li>
+<li>IMP-Management</li>
+<li>Clinical Trial Management System (CTMS)</li>
+</ul></li>
+<li>Data Warehousing</li>
+</ul>
+</section>
+<section id="regulatorische-anforderungen" class="level3">
+<h3 class="anchored" data-anchor-id="regulatorische-anforderungen">Regulatorische Anforderungen</h3>
+<ul>
+<li>Datenintegrität
+<ul>
+<li>Daten erfasst in einer Weise, dass ALCOA++-Grundsätze erfüllt sind</li>
+<li>A: Attributable - Zuordenbarkeit</li>
+<li>L: Legibility - Lesbarkeit</li>
+<li>C: Contemporaneous - zeitnah erhoben</li>
+<li>O: Original - original</li>
+<li>A: Accurate - genau</li>
+<li>+: complete</li>
+<li>+: consistent</li>
+<li>+: enduring</li>
+<li>+: available</li>
+</ul></li>
+</ul>
+</section>
+<section id="risiken-für-die-datenintegrität" class="level3">
+<h3 class="anchored" data-anchor-id="risiken-für-die-datenintegrität">Risiken für die Datenintegrität</h3>
+<ul>
+<li>Digitalisierung von Papierressourcen</li>
+<li>Medienbrüche</li>
+<li>Transfer zwischen Systemen</li>
+<li>Vorbereitung und Durchführung der Archivierung</li>
+<li>Lesbarkeit von Formaten</li>
+<li>veraltete proprietäre Datentypen</li>
+<li>Verfall von Datenträgern</li>
+<li>(unbekannter) Informationsverlust</li>
+<li>Verfügbarkeitsprobleme</li>
+</ul>
+</section>
+<section id="computersystemvalidierung" class="level3">
+<h3 class="anchored" data-anchor-id="computersystemvalidierung">Computersystemvalidierung</h3>
+<p>Das Computersystem muss jederzeit in einem kontrollierten Zustand sein. Änderungen müsen geplant und nachweisbar und nachvollziehbar dokumentiert werden. Der Aufwand zur Erfüllung dieser Anforderungen ist hoch. Daher werden risikobasierte Ansätze gewählt.</p>
+<p>ISPE GAMP5 (2nd edition) und GMP Annex 11</p>
+<p><strong>Validierung nach GAMP 5</strong></p>
+<ul>
+<li>Planning</li>
+<li>Specification</li>
+<li>Configuration</li>
+<li>Verification</li>
+<li>Reporting</li>
+<li>User Acceptance Test</li>
+</ul>
+<p><img src="./datenmanagement1/images/original.jpg" class="img-fluid"></p>
+</section>
+<section id="datenschutz" class="level3">
+<h3 class="anchored" data-anchor-id="datenschutz">Datenschutz</h3>
+<p>Es gilt die Europäische Datenschutzgrundverordnung. Studiendaten sind patientenbezogene Gesundheitsdaten. Zusammenarbeit mit Firmen aus anderen Ländern ist möglich bei Vorliegen eines Angemessenheitsbeschlusses der EU.</p>
+</section>
+<section id="ai-im-kontext-der-pharma-forschung" class="level3">
+<h3 class="anchored" data-anchor-id="ai-im-kontext-der-pharma-forschung">AI im Kontext der Pharma-Forschung</h3>
+<p><a href="https://www.ema.europa.eu/en/documents/other/guiding-principles-good-ai-practice-drug-development_en.pdf">EMA / FDA Joint Guiding Principles of Good AI Practice in Drug Development</a></p>
 
 
+</section>
+</section>
 </section>
 
 </main> <!-- /main -->
@@ -1926,7 +2264,8 @@ posterior mean: <span class="math inline">\(0.2 * 0.054 + 0.6*0.946\)</span></p>
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -1935,8 +2274,69 @@ posterior mean: <span class="math inline">\(0.2 * 0.054 + 0.6*0.946\)</span></p>
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1950,6 +2350,7 @@ posterior mean: <span class="math inline">\(0.2 * 0.054 + 0.6*0.946\)</span></p>
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -2112,44 +2513,54 @@ posterior mean: <span class="math inline">\(0.2 * 0.054 + 0.6*0.946\)</span></p>
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -2247,6 +2658,9 @@ posterior mean: <span class="math inline">\(0.2 * 0.054 + 0.6*0.946\)</span></p>
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 

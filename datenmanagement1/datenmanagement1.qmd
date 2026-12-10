@@ -1,0 +1,258 @@
+# Datenmanagement I
+
+## Was ist klinische Datenmanagement?
+
+### Klinische Studien
+
+Eine klinische Studie ist ein wissenschaftliches Experiment (am Menschen), das nötig ist, um zuverlässig wirksame Medikamente und Medizinprodukte zu entwickeln.
+
+### Die VUCA-Welt
+
+[Wikipediea](https://de.wikipedia.org/wiki/VUCA)
+
+* V - Volatility
+
+* U - Uncertainty
+
+* C - Complexity
+
+* A - Ambiguity
+
+### Planung der klinischen Datenmanagementaktivitäten
+
+* Prüfplan / Protokoll
+  + Anforderungen an das Datenmanegement beschreiben
+  + Screening
+  + Ein- und Ausschlusskriterien
+  + Endpunkte
+  + Schedule of Assessments
+  + Randomisierung und Verblindung
+  + Data Austerity
+  + Quelldaten / Direkterfassung
+* Data Management Plan (DMP)
+  + Qualitätsmaßnahmen
+  + Review und Codierprozesse
+  + Datentransfers
+  + Datenbankabschluss
+  + Archivierung
+* Case Report Form (CRF)
+  + Patient ID, Demographie
+  + Screening
+  + Wiederholungsvisiten
+  + (Patienten-)Sicherheit
+  + Edit Checks
+  + Schnittstellen
+
+### Datenmanagement heute
+
+#### Datenintegrität
+
+* Quelldaten
+* Eigentum
+* Unterschriften
+* Datenprozesse
+
+#### Virtuelle oder verteilte Studien (DCT)
+
+* Datenerhebung beim Patienten
+* Flying Study Nurse
+* Daten von Prüfzentren
+* Datenschutz
+
+#### Real World Data / Real Worl Evidence
+
+* Datenbanken
+* Daten aus Registern oder Early Access Programmen
+
+#### Unterschiedlichste Quellen
+
+* Wearables, Smart Watches
+* Sensoren
+* Spezialgeräte
+* Speziallabors
+
+#### Große Datenmengen
+
+* Screening
+* Sequencing
+* Devices
+
+### Herausforderungen bei DCT
+
+* Für viele Technologien ungeklärte Rechtslage
+* Unklare Anforderungen an Computersystemvalidierung
+* Technologien nicht standardisiert
+* Akzeptanz und Durchführbarkeit
+
+## CRFs in der Praxis
+
+**Definition nach ICH E6**: A tool designed to record protocol-required information to be reported by the investigator to the sponsor on each trial participant (see Data Acquisition Tool).
+
+* Neben dem Studienprotokoll ist das CRF das wichtigste Studiendokument
+* Alle vom Studienprotokoll geforderten Daten und Informationen müssen im CRF erhoben werden.
+* Grundlage der CRF-Entwicklung sollte eine fortgeschrittene / pre-final Version des Protokolls sein.
+* Anforderungen an das Studienprotokoll aus Datenmanageemnt-Sicht:
+  + Angabe / Flowchart der Visiten
+  + Umfassende Beschreibung der zu erhebenden Daten im Protokoll
+
+### Erforderliche Daten
+
+* Demographische Daten
+* Anamnese / Risikofaktoren
+* Ein- / Ausschlusskriterien
+* Durchführung der Intervention
+* Produktmängel
+* Endpunkte
+* Sicherheitsparameter: AEs, SAEs
+* Protokollabweichungen
+* Studienende / Studienabbruch
+* Bereits an CONSORT statement requirements denken!
+
+### CRF-Design
+
+* Einheitliches Layout über alle CRF-Seiten
+* Chronologische Abbildung des Studienverlaufs
+* Visiten in logische Einheiten / Module unterteilen
+* Reihenfolge der Antwortmöglichkeiten identisch
+* mögliche natürliche Reihenfolge von Antwortmöglichkeiten beachten (z.B. leicht -> mittel -> schwer)
+* Vermeidung von doppelter Verneinung
+* Keine redundanten Fragen
+* Vermeidung von Freitexten
+* Größe der Felder für die entsprechenden Antworten passend gestalten
+* Vorgabe von Maßeinheiten / Formaten
+* Vermeidung von Abkürzburgen
+* Vermeidung von Berechnungen
+* Unterschrift des Prüfarztes
+
+### CRF-Review
+
+**Datenmanager**
+
+* CRF konsistent mit finaler Protokollversion?
+* Freitext nötog?
+* Layout konsistent?
+* Umsetzbarkeit in Datenbank
+
+**Mediziner**
+
+**Biometriker**
+
+* primäre und sekundäre Endpunkte konsistent mit dem Protokoll erfasst?
+
+**Praxistest / User Acceptance Test**
+
+* Probeausfüllen anhand von Dummy-Daten
+
+**Freigabe**
+
+* Durch Studienleitung und verantwortlichem Biometriker
+
+### CRF-Änderungen
+
+bei:
+
+* Protokoll-Amendment
+* Erkennen von fehlenden Angaben im CRF
+
+
+## Systeme zur Datenerfassung
+
+### Geeignete Systeme
+
+Verantwortlich für Daten heißt:
+
+* Datenintegrität sicherstellen
+* Datenflüsse kontrollieren
+* Datenschutz beachten
+
+Beispiele für Systeme:
+
+* CRF
+* eCRF und EDC Systeme
+* IRT Systeme
+* Mobile Geräte und Smartphones
+* Telemedizingeräte
+* Wearables
+* Laborinformationssysteme
+* Real World Data
+
+### Anforderungen an electronic data capture (EDC)-Systeme
+
+**Grundfunktionalität**
+
+* Abbildungen des Patientenfragebogens
+  + Einmalige Seiten (z.B. SAEs)
+  + Wiederkehrende Seiten (z.B. Visiten)
+  + Listenseiten
+* Abbildung der Datenflüsse
+  + Dateneingabe
+  + Überprüfung und Monitoring
+  + Prüfarztunterschrift
+  + Export und Transfer
+  + Codierung
+
+**erweiterte Funktionalitäten**
+
+* Bibliotheken
+  + Metadata Repository
+  + CRF-Bibliotheken
+* Reporting
+  + Statusberichte / Dashboards
+  + Business Intelligence
+* Integration
+  + Randomisierung
+  + IMP-Management
+  + Clinical Trial Management System (CTMS)
+* Data Warehousing
+
+### Regulatorische Anforderungen
+
+* Datenintegrität
+  + Daten erfasst in einer Weise, dass ALCOA++-Grundsätze erfüllt sind
+  + A: Attributable - Zuordenbarkeit
+  + L: Legibility - Lesbarkeit
+  + C: Contemporaneous - zeitnah erhoben
+  + O: Original - original
+  + A: Accurate - genau
+  + +: complete
+  + +: consistent
+  + +: enduring
+  + +: available
+
+### Risiken für die Datenintegrität
+
+* Digitalisierung von Papierressourcen
+* Medienbrüche
+* Transfer zwischen Systemen
+* Vorbereitung und Durchführung der Archivierung
+* Lesbarkeit von Formaten
+* veraltete proprietäre Datentypen
+* Verfall von Datenträgern
+* (unbekannter) Informationsverlust
+* Verfügbarkeitsprobleme
+
+### Computersystemvalidierung
+
+Das Computersystem muss jederzeit in einem kontrollierten Zustand sein. Änderungen müsen geplant und nachweisbar und nachvollziehbar dokumentiert werden. 
+Der Aufwand zur Erfüllung dieser Anforderungen ist hoch. Daher werden risikobasierte Ansätze gewählt.
+
+ISPE GAMP5 (2nd edition) und GMP Annex 11
+
+**Validierung nach GAMP 5**
+
+* Planning
+* Specification
+* Configuration
+* Verification
+* Reporting
+* User Acceptance Test
+
+![](/datenmanagement1/images/original.jpg)
+
+### Datenschutz
+
+Es gilt die Europäische Datenschutzgrundverordnung. Studiendaten sind patientenbezogene Gesundheitsdaten. Zusammenarbeit mit Firmen aus anderen Ländern ist möglich bei Vorliegen eines Angemessenheitsbeschlusses der EU.
+
+### AI im Kontext der Pharma-Forschung
+
+[EMA / FDA Joint Guiding Principles of Good AI Practice in Drug Development](https://www.ema.europa.eu/en/documents/other/guiding-principles-good-ai-practice-drug-development_en.pdf)

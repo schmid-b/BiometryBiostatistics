@@ -5,3 +5,5 @@ author: "Benedikt Schmid"
 ---
 
 {{< include biometrie1/biometrie1.qmd >}}
+
+{{< include datenmanagement1/datenmanagement1.qmd >}}
