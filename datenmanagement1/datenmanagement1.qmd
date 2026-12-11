@@ -1,6 +1,6 @@
 # Datenmanagement I
 
-## Was ist klinische Datenmanagement?
+## Was ist klinisches Datenmanagement?
 
 ### Klinische Studien
 
@@ -247,7 +247,7 @@ ISPE GAMP5 (2nd edition) und GMP Annex 11
 * Reporting
 * User Acceptance Test
 
-![](/datenmanagement1/images/original.jpg)
+![Quelle: [https://www.devicemed.de/software-validierung-nach-gamp-5-im-komplettpaket-zur-freigabe-a-863621/](https://www.devicemed.de/software-validierung-nach-gamp-5-im-komplettpaket-zur-freigabe-a-863621/)](/datenmanagement1/images/original.jpg)
 
 ### Datenschutz
 
@@ -256,3 +256,435 @@ Es gilt die Europäische Datenschutzgrundverordnung. Studiendaten sind patienten
 ### AI im Kontext der Pharma-Forschung
 
 [EMA / FDA Joint Guiding Principles of Good AI Practice in Drug Development](https://www.ema.europa.eu/en/documents/other/guiding-principles-good-ai-practice-drug-development_en.pdf)
+
+
+## Data Sharing
+
+**Data Sharing ist eine ethische Verpflichtung gegenüber den Patienten, die sich mit einer Studienteilnahme Risiken ausgesetzt haben**
+
+### Notwendige Schritte
+
+* Zugang zu den Daten schaffen
+* Kopie von CRF mit Variablen- und Formatbeschreibung
+* Kopie von Protokoll, Statistischem Analyseplan
+* Zusammenstellung des Datenpakets
+* Qualitätskontrolle
+  + Verständnis durch nicht-involvierte Personen gewährleistet?
+  + De-Identifikation erfolgreich?
+
+### De-Identifikation
+
+* Patienten-Identifikation: Zuweisung einer anderen Identifikation
+* Datumsangaben...
+  + entfernen
+  + ändern in Angaben relativ zum Studienbeginn
+* Freitext ändern
+* Extremwerte und seltene Charakteristika entfernen
+* Dokumentation der verwendeten Regeln ist essentiell
+* Umfangreiches Methodenspektrum ist verfügbar, z.B.
+  + [PHUSE group (2015)](https://pharmasug.org/proceedings/2015/DS/PharmaSUG-2015-DS10.pdf)
+  + [Nelson (2015)](https://support.sas.com/resources/papers/proceedings15/1884-2015.pdf)
+
+### Anonymisierung
+
+[European Data Protection Board - Guidelines 02/2026 on Anonymisation](https://www.edpb.europa.eu/system/files_en?file=2026-09/edpb_guidelines_202602_anonymisation_v1_en_0.pdf)
+
+Vorbereitung und Durchführung des Data Sharings ist mitunter mit erheblichem Ressourcenaufwand verbunden (s. [Tudur Smith et al., 2017](https://doi.org/10.1186/s13063-017-2067-4))
+
+::: {.callout-tip}
+
+Ressourcen für das Data Sharing können bereits bei der Beantragung von Fördermitteln mit berücksichtigt werden
+
+:::
+
+### Empfehlungen zum Data Sharing
+
+* Erstellung des Data Sharing Datenpakets
+  + am Ende der Studie
+  + durch Studienpersonal
+  + als Standard-Arbeitsschritt in klinischen Studien
+* Plan für Data Sharing
+  + im Protokoll
+  + im Data Management Plan
+* wo immer möglich: Veermeidung der Erhebung von identifizierenden Informationen
+
+### Data Sharing Plattformen
+
+Verschiedene Initiativen, teilweise auch unter Beteiligung von Pharmaunternehmen. Eine unabhängige Non-Profit-Plattform ist [Vivli](https://vivli.org)
+
+### FAIR-Kriterien des Data-Sharings
+
+Nach [Wilkinson 2016](https://doi.org/10.1038/sdata.2016.18)
+
+* F: Findable
+* A: Accessible
+* I: Interoperable
+* R: Reusable
+
+Ein Review hat verschiedenen Plattformen in Bezug auf die Anwendbarkeit der FAIR-Kriterien untersucht: [Guillot, P., Bøgsted, M. & Vesteghem, C. FAIR sharing of health data: a systematic review of applicable solutions. Health Technol. 13, 869–882 (2023).](https://doi.org/10.1007/s12553-023-00789-5)
+
+## Datenqualitätssicherung
+
+### Datenquellen
+
+* Source Data
+  + oft die Krankenakte
+  + Kann der CRF sein (muss dann aber im Prüfplan spezifiziert sein)
+
+* Datenerfassung
+  + Aufnahme der Daten aus der Behandlungsakte in die Studiendatenbank
+  + Daten müssen zeitnah und akkurat erfasst werden (Datenintegrität)
+
+* Datenpflege und -validierung
+ + aufwändiger Prozess, insbesondere bei Papierdokumentation
+ + Automatische Tests von Daten müssen vor Verwendung geplant, programmiert und validiert werden
+ + Nicht alle Prüfungen auf Konsistenz, Plausibilität und Korrektheit können im Moment der Dateneingabe erfolgen
+
+* Standardisierung
+  + CDISC Standards and Controlled Terminology
+  + Daten müssen auswertbar und überprüfbar sein
+  + Programme zur Überprüfung sollten wiederverwertbar sein
+  + Die Daten sollten zwischen Studien vergleichbar sein
+  + Der Datenstandrad ist SDTM
+
+* Derived Data
+  + Berechnung und Ableitung von Daten muss dokumentiert werden
+  + für übliche, häufige Ableitungen gibt es Standards: ADaM
+  + Typische Berechnungen: Medizinische Scores, Indices, Behandlungsdauern...
+
+### Prinzipien der Datenerfassung
+
+#### Begründetheit
+
+Die Datenerfassung soll Parameter erfassen, die für das medizinische Experiment benötigt werden. Eine zentrale Rolle spielt die DSGVO
+
+#### Korrektheit
+
+* Maschinelle Auswertbarkeit
+* wahrheitsgemäß und vollständig
+
+#### Compliance ICH E6 (R3)
+
+* Fortlaufende Bewertung der Risiken einer Studie
+* Steuerung von QS-Maßnahmen risikobasiert
+
+#### Effizienz
+
+* Parallele Prozesse zur Verarbeitung der Daten
+* Kein Zeitverzug für Kontrollfunktionen
+* "Inspection Readiness"
+
+### Verantwortlichkeiten
+
+#### Prüfarzt
+
+* für die Korrektheit und Vollständigkeit der Studiendaten (ICH E6, 4.9)
+* zeitnahe und akkurate Dokumentation der Studiendaten
+* ist Eigentümer der Patientendaten auch über die Aufbewahrungsfrist.
+
+#### Sponsor
+
+* Maßnahemen zur Qualitätssicherung
+* fortlaufende Risikobewertung
+
+
+#### Datenmanagement (Sponsor / CRO)
+
+* liefert die überprüfte und konsolidierte Studiendatenbank
+* pflegt Daten und überwacht die Datenqualität
+* überwacht und validiert Datentransfers
+
+### Prozesse (SOP)
+
+Standardprozesse im Datenmanagement sollten im Datenmanagementplan beschrieben werden:
+
+* CRF-Erstellung
+  + Design
+  + Review durch alle Stakeholder
+  + Qualitätskontrolle und Abnahme
+* Datenmanagement
+  + Darstellung des Datenflusses
+  + Datenqualität
+  + Datenbankschluss
+* Datentransfers
+  + Definition
+  + Planung
+  + Qualitätskontrolle
+* Archivierung
+  + Zeitpunkt
+  + Dauer
+  + Kontrolle
+  + Verfahren
+
+### Der Datenmanagementplan
+
+Der Datenmanagementplan beschreibt Details zu CRF, Qualitätsvorgaben, Review-Prozesse, Datentransfers, Datenimport und Datenbankschluss.
+
+### Datentransfers
+
+**Datenaustausch von externen Quellen planen:**
+
+* Datenformate
+* Häufigkeit
+* Ort möglicher Datenänderung definieren
+
+**Datenaustausch testen:**
+
+* verschiedene, auch extreme Parameter
+* wiederholte, doppelte und korrigierte Datensätze
+* Test dokumentieren
+
+**Transfer dokumentieren:**
+
+* Importergebnisse
+* Log-Files
+* QA des Imports
+
+### Source Data Verification (SDV)
+
+* Aufgabe des klinschen Monitors
+* Überprüfung der Verknüpfung der Studiendaten mit den realen Daten
+* Qualitätssicherung beim ersten Medienbruch
+
+Heutzutage findet das Monitoring als sog. targeted SDV statt, d.h. dass nicht 100% der Daten überprüft werden, sondern nach einem vorab definierten, risikobasierten Monitoringplan.
+
+### Datenbankschluss
+
+Der Datenbankschluss erfolgt nach Unterschrift des Prüfers und der Bestätigung aller im Datenmanagementplan beannten Stakeholder. Er muss dokumentiert werden und überführt die Datenbank in eine archivierbare, unveränderbare Version. **Die Entblindung erfolgt erst nach Datenbankschluss.**
+
+In seamless study designs erfolgen häufig Interimsanalysen auf der Grundlage von sog. *interim snapshots*. Alternativ können innerhalb sog. *cascaded database* designs zu "Interimszeitpunkten" jeweils finale Datenbankabschlüsse erfolgen.
+
+## Datenstandards
+
+Als Datenstandard in Arzneimittelstudien hat sich der [CDISC](https://www.cdisc.org/standards)-Standard durchgesetzt. Hier existieren verschiedene Substandards für unterschiedliche Teilbereiche.
+
+### CDASH
+
+CDAS ist ein Formatstandard und stellt sicher, dass Daten auf eine einheitliche Weise erhoben werden. Es ist eine lange Reihe von Variablen definiert, die häufig in CRFs vorkommen. Zur Definition gehören Variablenname, Label, Definition, Text im CRF, Hinweis zum SDTM-Mapping und ein Link zu einer Codeliste.
+
+Die CRF-Erstellung wird damit standardisiert. 
+
+**Controlled Terminology** hilft z.B. bei faktoriellen Variablen, die Level standardisiert zu benennen.
+
+### SDTM
+
+SDTM ist ein Standard für die Organisation und Formatierung von Daten(sätzen). Dabei werden (sofern zuvor definiert) die CDASH-Variablen auf SDTM-Variablen und Datensätze gemapped.
+
+CDASH unterstützt eine einheitliche Datenerhebung und die Rückverfolgbarkeit der Daten bis in SDTM. Bei der Übertragung können Umformungen oder Ableitungen erforderlich sein.
+
+### ODM
+
+ODM ist ein Standard zum Austausch sowohl von CRF-(Struktur)-Daten als auch erhobenen Werten. ODM enthält dabei auch AuditTrail- und Metadaten. Somit können via ODM komplette *CRF-Snapshots* exportiert und geteilt werden. Auch Archivversionen von abgeschlossenen Datenbanken können so gespeichert werden.
+
+```{mermaid}
+%%| label: fig-CDISC
+%%| fig-cap: Beziehung der verschiedenen Datenstandards zueinander
+
+flowchart LR
+  A[CDASH<br/>Wie Daten erhoben werden] --> B[EDC / Studiensystem<br/>Datenerfassung]
+  B <--> O[ODM<br/>Format zum Austausch<br/>klinischer Daten und Metadaten]
+  B --> C[SDTM<br/>Struktur für die Einreichung]
+  C --> D[ADaM<br/>Analysedatensätze]
+
+  classDef default fill:#C61826,stroke:#7a0119,color:#ffffff
+  class A,B,O,C,D default
+  linkStyle 0,1,2,3 stroke:#222222,stroke-width:2px
+```
+
+### ADaM
+
+ADaM-Daten sind Tabellen, die optimiert sind für statsitische Analyse und Datenpräsentation. Es ist kein Audit Trail enthalten. 
+
+## Pharmakovigilanz
+
+### Maßnahmen zum Schutz vor unmittelbarer Gefahr
+
+* Unterbrechung der Studie: Wiederaufnahme nach Amendment / Wiederherstellung der Sicherheit
+* Studienabbruch:
+  + für einzelne Teilnehmer
+  + für ein Prüfzentrum
+  + gesamte Studie
+* Entblindung
+  + einzelne Teilnehmer
+  + alle Teilnehmer
+
+### Begriffe
+
+
+#### AE: Adverse Event
+
+Jedes **medizinisch wichtige Ereignis** nach Einnahme des Prüfpräparates. Das unerwünschte Ereignis muss **nicht unbedingt in einem kausalen Zusammenhang** mit der Behandlung stehen.
+
+Sonderfall AESI: Adverse Event of Special Interest. Diese AE sind (zumeist der Aufsichtsbehörde) meldepflichtig, wenn auch ohne gesetzliche Frist. AESI werden vorab im Genehmigungsprozess definiert.
+
+#### SAE : Serious Adverse Event
+
+* Tod
+* Unmittelbare Lebensbedrohung
+* neue oder verlängerte Hospitalisierung: hierbei aber nur, wenn die stationäre Aufnahme *medizinisch notwendig* war
+* bleibende Behinderung / Invalidität
+* kongenitale Anomalie
+* medizinisch hochrelevant
+
+Die Intensität des SAE muss ärztlich beurteilt werden:
+
+* Grad 1: mild
+* Grad 2: moderat
+* Grad 3: schwer
+* Grad 4: lebensbedrohlich
+* Grad 5: Tod
+
+Die Meldefrist für die Initialmeldung (*Wer* meldet *wen* mit *welchem Event* seit *wann*?) beträgt 24 Stunden.
+
+#### SAR: Serious Adverse Reaction
+
+Schwerwiegende Arzneimittel**wirkung**, d.h. es wird ein kausaler Zusammenhang mit der Prüfmedikation gesehen.
+
+::: {.columns}
+
+::: {.column}
+Positive Kausalität:
+
+* definitely related
+* probably related
+* possibly related
+* not assessable
+
+:::
+
+::: {.column}
+Negative Kausalität:
+
+* unlikely related
+* not related
+
+:::
+
+:::
+
+
+#### SUSAR: Suspected Unexpected Serious Adverse Reaction
+
+Unerwartet bedeutet in diesem Zusammenhang, dass eine unerwünschte Wirkung entweder neu oder in neuer Intensität aufgetreten ist. Diese Einschätzung ist Aufgabe des Sponsors. Die Meldefrist and die Behörden. ist 7 Tage bei Grad 4 und 5 sowie 14 Tage bei Grad 1-3.
+
+
+#### Special Situations
+
+Special Situations sind nicht regulierte Events während einer klinischen Prüfung, die aus Gründen der Pharmakovigilanz dennoch gemeldet werden sollten (z.B. Schwnagerschaft)
+
+```{r}
+#| label: fig-safety-terms-pharma
+#| fig-cap: "Beziehung zwischen AE, SAE, SAR und SUSAR"
+#| fig-alt: "Verschachtelte Kreise: AE enthält SAE, SAE enthält SAR, SAR enthält SUSAR"
+#| echo: false
+#| fig-width: 5
+#| fig-height: 5
+
+library(ggplot2)
+library(ggforce)
+
+kreise <- data.frame(
+  name = factor(c("AE", "SAE", "SAR", "SUSAR"), levels = c("AE", "SAE", "SAR", "SUSAR")),
+  y0 = c(0, -0.8, -1.6, -2.3),
+  r = c(3, 2.2, 1.4, 0.7)
+)
+
+ggplot(kreise) +
+  geom_circle(aes(x0 = 0, y0 = y0, r = r, fill = name), color = "#590D08", linewidth = 0.6) +
+  scale_fill_manual(values = c(AE = "#F4F1EA", SAE = "#E8A9A6", SAR = "#C61826", SUSAR = "#590D08")) +
+  annotate("text", x = 0, y = 2.45, label = "AE", color = "#590D08", fontface = "bold", size = 5) +
+  annotate("text", x = 0, y = 1.75, label = "unerwünschtes Ereignis", color = "#590D08", size = 3) +
+  annotate("text", x = 0, y = 0.95, label = "SAE", color = "#590D08", fontface = "bold", size = 5) +
+  annotate("text", x = 0, y = 0.4, label = "schwerwiegend", color = "#590D08", size = 3) +
+  annotate("text", x = 0, y = -0.45, label = "SAR", color = "#F4F1EA", fontface = "bold", size = 5) +
+  annotate("text", x = 0, y = -0.95, label = "kausal möglich", color = "#F4F1EA", size = 3) +
+  annotate("text", x = 0, y = -2.15, label = "SUSAR", color = "#F4F1EA", fontface = "bold", size = 4) +
+  annotate("text", x = 0, y = -2.6, label = "unerwartet", color = "#F4F1EA", size = 2.6) +
+  coord_fixed() +
+  theme_void() +
+  theme(legend.position = "none")
+
+```
+
+#### Special Situations
+
+Special Situations sind nicht regulierte Events während einer klinischen Prüfung, die aus Gründen der Pharmakovigilanz dennoch gemeldet werden sollten (z.B. Schwangerschaft)
+
+#### Serious Breaches
+
+Ein *schwerwiegender Verstoß*, durch den die Sicherheit oder die Rechte eines Teilnehmers oder die Belastbarkeit der Studien wahrscheinlich erheblich beeinträchtigt werden. Ein solcher Verstoß muss vom Sponsor unmittelbar an die Behörden gemeldet werden und werden nach Assessment durch die Behörden veröffentlicht.
+
+## Devicevigilanz
+
+Die Bestimmungen zur Devicevigilanz sind geregelt in der **Medizinprodukte-Anwendermelde- und Informationsverordnung** sowie **DIN EN ISO 14155:2020**.
+
+### Begriffe
+
+Analog zur Pharmakovigilanz werden ähnliche Begriffe auch für die Devicevigilanz verwendet (Adverse Device Effect, Serious Adverse Device Effect, Unanticipated Serious Adverse Device Effect).
+
+```{r}
+#| label: fig-safety-terms-device
+#| fig-cap: "Beziehung zwischen AE/ADE, SAE, SADE und USADE"
+#| fig-alt: "Verschachtelte Kreise: AE enthält SAE, SAE enthält SADE, SADE enthält USADE"
+#| echo: false
+#| fig-width: 5
+#| fig-height: 5
+
+library(ggplot2)
+library(ggforce)
+
+kreise <- data.frame(
+  name = factor(c("AE", "SAE", "SADE", "USADE"), levels = c("AE", "SAE", "SADE", "USADE")),
+  y0 = c(0, -0.8, -1.6, -2.3),
+  r = c(3, 2.2, 1.4, 0.7)
+)
+
+ggplot(kreise) +
+  geom_circle(aes(x0 = 0, y0 = y0, r = r, fill = name), color = "#590D08", linewidth = 0.6) +
+  scale_fill_manual(values = c(AE = "#F4F1EA", SAE = "#E8A9A6", SADE = "#C61826", USADE = "#590D08")) +
+  annotate("text", x = 0, y = 2.45, label = "AE", color = "#590D08", fontface = "bold", size = 5) +
+  annotate("text", x = 0, y = 1.75, label = "unerwünschtes Ereignis", color = "#590D08", size = 3) +
+  annotate("text", x = 0, y = 0.95, label = "SAE", color = "#590D08", fontface = "bold", size = 5) +
+  # annotate("text", x = 0, y = 0.4, label = "schwerwiegend", color = "#590D08", size = 3) +
+  annotate("text", x = 0, y = -0.45, label = "SADE", color = "#F4F1EA", fontface = "bold", size = 5) +
+  # annotate("text", x = 0, y = -0.95, label = "kausal möglich", color = "#F4F1EA", size = 3) +
+  annotate("text", x = 0, y = -2.15, label = "USADE", color = "#F4F1EA", fontface = "bold", size = 4) +
+  # annotate("text", x = 0, y = -2.6, label = "unerwartet", color = "#F4F1EA", size = 2.6) +
+  coord_fixed() +
+  theme_void() +
+  theme(legend.position = "none")
+
+```
+
+### weitere Begriffe
+
+#### Produktmangel (Device Deficiency)
+Unzulänglichkeit bezüglich
+
+* Identifizierung
+* Qualität
+* Haltbarkeit
+* Zuverlässigkeit
+* Sicherheit und Leistung eines Prüfprodukts einschließlich Fehlfunktionen
+* Anwendungsfehlern oder
+* der vom Hersteller bereitgestellten Informationen
+
+#### Fehlfunktion
+
+Versagen eines Prüfproduktes auf die vorgesehene Weise zu funktionieren, wenn es in Übereinstimmung mit der Bedienungsanweisung oder dem Prüfplan verwendet wird.
+
+#### Benutzungsfehler
+
+Handlung oder Unterlassung einer Handlung, die eine andere Reaktion des Medizinprodukts bewirkt als vom Hersteller beabsichtigt.
+
+#### Vorkommnis
+
+Fehlfunktion oder Verschlechterung der Eigenschaften des Produkts, **nachdem die Markteinführung (inkl. CE) bereits erfolgt ist**.
+
+### Meldepflichten
+
+Der Prüfer meldet jedes SAE unverzüglich (max. 3 Kalendertage) nach Bekanntwerden an den Sponsor. In Bezug auf die Beurteilung des Kausalzusammenhangs muss eine separate Beurteilung durchgeführt werden, jeweils für: 
+
+* die medizinische Prozedur,
+* das Medizinprodukt und
+* sonstiges (studienspezifisch, z.B. Arzneimittel)

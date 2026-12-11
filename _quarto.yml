@@ -3,10 +3,23 @@ project:
   output-dir: docs
 website:
   title: "Medical Biometry / Biostatistics"
-  
+
+brand:
+  typography:
+    fonts:
+      - family: Libre Franklin
+        source: google
+      - family: Libre Franklin
+        source: google
+    base: Inter
+    headings: Inter
+
 format:
   html:
     toc: true
     toc-location: right
     toc-depth: 3
     toc-title: "Inhalt"
+    
+filters:
+  - snow

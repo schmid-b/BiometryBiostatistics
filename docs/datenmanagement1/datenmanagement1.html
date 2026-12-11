@@ -46,6 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-8a6c6d3613ab290d596ef53e5f3d5925.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/magic-snowflakes-6.0.1/snowflakes.min.js"></script>
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -73,6 +74,9 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
 
 </head>
@@ -91,7 +95,7 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#datenmanagement-i" id="toc-datenmanagement-i" class="nav-link active" data-scroll-target="#datenmanagement-i">Datenmanagement I</a>
   <ul class="collapse">
-  <li><a href="#was-ist-klinische-datenmanagement" id="toc-was-ist-klinische-datenmanagement" class="nav-link" data-scroll-target="#was-ist-klinische-datenmanagement">Was ist klinische Datenmanagement?</a>
+  <li><a href="#was-ist-klinisches-datenmanagement" id="toc-was-ist-klinisches-datenmanagement" class="nav-link" data-scroll-target="#was-ist-klinisches-datenmanagement">Was ist klinisches Datenmanagement?</a>
   <ul class="collapse">
   <li><a href="#klinische-studien" id="toc-klinische-studien" class="nav-link" data-scroll-target="#klinische-studien">Klinische Studien</a></li>
   <li><a href="#die-vuca-welt" id="toc-die-vuca-welt" class="nav-link" data-scroll-target="#die-vuca-welt">Die VUCA-Welt</a></li>
@@ -116,6 +120,44 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#datenschutz" id="toc-datenschutz" class="nav-link" data-scroll-target="#datenschutz">Datenschutz</a></li>
   <li><a href="#ai-im-kontext-der-pharma-forschung" id="toc-ai-im-kontext-der-pharma-forschung" class="nav-link" data-scroll-target="#ai-im-kontext-der-pharma-forschung">AI im Kontext der Pharma-Forschung</a></li>
   </ul></li>
+  <li><a href="#data-sharing" id="toc-data-sharing" class="nav-link" data-scroll-target="#data-sharing">Data Sharing</a>
+  <ul class="collapse">
+  <li><a href="#notwendige-schritte" id="toc-notwendige-schritte" class="nav-link" data-scroll-target="#notwendige-schritte">Notwendige Schritte</a></li>
+  <li><a href="#de-identifikation" id="toc-de-identifikation" class="nav-link" data-scroll-target="#de-identifikation">De-Identifikation</a></li>
+  <li><a href="#anonymisierung" id="toc-anonymisierung" class="nav-link" data-scroll-target="#anonymisierung">Anonymisierung</a></li>
+  <li><a href="#empfehlungen-zum-data-sharing" id="toc-empfehlungen-zum-data-sharing" class="nav-link" data-scroll-target="#empfehlungen-zum-data-sharing">Empfehlungen zum Data Sharing</a></li>
+  <li><a href="#data-sharing-plattformen" id="toc-data-sharing-plattformen" class="nav-link" data-scroll-target="#data-sharing-plattformen">Data Sharing Plattformen</a></li>
+  <li><a href="#fair-kriterien-des-data-sharings" id="toc-fair-kriterien-des-data-sharings" class="nav-link" data-scroll-target="#fair-kriterien-des-data-sharings">FAIR-Kriterien des Data-Sharings</a></li>
+  </ul></li>
+  <li><a href="#datenqualitätssicherung" id="toc-datenqualitätssicherung" class="nav-link" data-scroll-target="#datenqualitätssicherung">Datenqualitätssicherung</a>
+  <ul class="collapse">
+  <li><a href="#datenquellen" id="toc-datenquellen" class="nav-link" data-scroll-target="#datenquellen">Datenquellen</a></li>
+  <li><a href="#prinzipien-der-datenerfassung" id="toc-prinzipien-der-datenerfassung" class="nav-link" data-scroll-target="#prinzipien-der-datenerfassung">Prinzipien der Datenerfassung</a></li>
+  <li><a href="#verantwortlichkeiten" id="toc-verantwortlichkeiten" class="nav-link" data-scroll-target="#verantwortlichkeiten">Verantwortlichkeiten</a></li>
+  <li><a href="#prozesse-sop" id="toc-prozesse-sop" class="nav-link" data-scroll-target="#prozesse-sop">Prozesse (SOP)</a></li>
+  <li><a href="#der-datenmanagementplan" id="toc-der-datenmanagementplan" class="nav-link" data-scroll-target="#der-datenmanagementplan">Der Datenmanagementplan</a></li>
+  <li><a href="#datentransfers" id="toc-datentransfers" class="nav-link" data-scroll-target="#datentransfers">Datentransfers</a></li>
+  <li><a href="#source-data-verification-sdv" id="toc-source-data-verification-sdv" class="nav-link" data-scroll-target="#source-data-verification-sdv">Source Data Verification (SDV)</a></li>
+  <li><a href="#datenbankschluss" id="toc-datenbankschluss" class="nav-link" data-scroll-target="#datenbankschluss">Datenbankschluss</a></li>
+  </ul></li>
+  <li><a href="#datenstandards" id="toc-datenstandards" class="nav-link" data-scroll-target="#datenstandards">Datenstandards</a>
+  <ul class="collapse">
+  <li><a href="#cdash" id="toc-cdash" class="nav-link" data-scroll-target="#cdash">CDASH</a></li>
+  <li><a href="#sdtm" id="toc-sdtm" class="nav-link" data-scroll-target="#sdtm">SDTM</a></li>
+  <li><a href="#odm" id="toc-odm" class="nav-link" data-scroll-target="#odm">ODM</a></li>
+  <li><a href="#adam" id="toc-adam" class="nav-link" data-scroll-target="#adam">ADaM</a></li>
+  </ul></li>
+  <li><a href="#pharmakovigilanz" id="toc-pharmakovigilanz" class="nav-link" data-scroll-target="#pharmakovigilanz">Pharmakovigilanz</a>
+  <ul class="collapse">
+  <li><a href="#maßnahmen-zum-schutz-vor-unmittelbarer-gefahr" id="toc-maßnahmen-zum-schutz-vor-unmittelbarer-gefahr" class="nav-link" data-scroll-target="#maßnahmen-zum-schutz-vor-unmittelbarer-gefahr">Maßnahmen zum Schutz vor unmittelbarer Gefahr</a></li>
+  <li><a href="#begriffe" id="toc-begriffe" class="nav-link" data-scroll-target="#begriffe">Begriffe</a></li>
+  </ul></li>
+  <li><a href="#devicevigilanz" id="toc-devicevigilanz" class="nav-link" data-scroll-target="#devicevigilanz">Devicevigilanz</a>
+  <ul class="collapse">
+  <li><a href="#begriffe-1" id="toc-begriffe-1" class="nav-link" data-scroll-target="#begriffe-1">Begriffe</a></li>
+  <li><a href="#weitere-begriffe" id="toc-weitere-begriffe" class="nav-link" data-scroll-target="#weitere-begriffe">weitere Begriffe</a></li>
+  <li><a href="#meldepflichten" id="toc-meldepflichten" class="nav-link" data-scroll-target="#meldepflichten">Meldepflichten</a></li>
+  </ul></li>
   </ul></li>
   </ul>
 </nav>
@@ -128,8 +170,8 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="datenmanagement-i" class="level1">
 <h1>Datenmanagement I</h1>
-<section id="was-ist-klinische-datenmanagement" class="level2">
-<h2 class="anchored" data-anchor-id="was-ist-klinische-datenmanagement">Was ist klinische Datenmanagement?</h2>
+<section id="was-ist-klinisches-datenmanagement" class="level2">
+<h2 class="anchored" data-anchor-id="was-ist-klinisches-datenmanagement">Was ist klinisches Datenmanagement?</h2>
 <section id="klinische-studien" class="level3">
 <h3 class="anchored" data-anchor-id="klinische-studien">Klinische Studien</h3>
 <p>Eine klinische Studie ist ein wissenschaftliches Experiment (am Menschen), das nötig ist, um zuverlässig wirksame Medikamente und Medizinprodukte zu entwickeln.</p>
@@ -417,7 +459,12 @@ ul.task-list li input[type="checkbox"] {
 <li>Reporting</li>
 <li>User Acceptance Test</li>
 </ul>
-<p><img src="../datenmanagement1/images/original.jpg" class="img-fluid"></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../datenmanagement1/images/original.jpg" class="img-fluid figure-img"></p>
+<figcaption>Quelle: <a href="https://www.devicemed.de/software-validierung-nach-gamp-5-im-komplettpaket-zur-freigabe-a-863621/">https://www.devicemed.de/software-validierung-nach-gamp-5-im-komplettpaket-zur-freigabe-a-863621/</a></figcaption>
+</figure>
+</div>
 </section>
 <section id="datenschutz" class="level3">
 <h3 class="anchored" data-anchor-id="datenschutz">Datenschutz</h3>
@@ -426,6 +473,461 @@ ul.task-list li input[type="checkbox"] {
 <section id="ai-im-kontext-der-pharma-forschung" class="level3">
 <h3 class="anchored" data-anchor-id="ai-im-kontext-der-pharma-forschung">AI im Kontext der Pharma-Forschung</h3>
 <p><a href="https://www.ema.europa.eu/en/documents/other/guiding-principles-good-ai-practice-drug-development_en.pdf">EMA / FDA Joint Guiding Principles of Good AI Practice in Drug Development</a></p>
+</section>
+</section>
+<section id="data-sharing" class="level2">
+<h2 class="anchored" data-anchor-id="data-sharing">Data Sharing</h2>
+<p><strong>Data Sharing ist eine ethische Verpflichtung gegenüber den Patienten, die sich mit einer Studienteilnahme Risiken ausgesetzt haben</strong></p>
+<section id="notwendige-schritte" class="level3">
+<h3 class="anchored" data-anchor-id="notwendige-schritte">Notwendige Schritte</h3>
+<ul>
+<li>Zugang zu den Daten schaffen</li>
+<li>Kopie von CRF mit Variablen- und Formatbeschreibung</li>
+<li>Kopie von Protokoll, Statistischem Analyseplan</li>
+<li>Zusammenstellung des Datenpakets</li>
+<li>Qualitätskontrolle
+<ul>
+<li>Verständnis durch nicht-involvierte Personen gewährleistet?</li>
+<li>De-Identifikation erfolgreich?</li>
+</ul></li>
+</ul>
+</section>
+<section id="de-identifikation" class="level3">
+<h3 class="anchored" data-anchor-id="de-identifikation">De-Identifikation</h3>
+<ul>
+<li>Patienten-Identifikation: Zuweisung einer anderen Identifikation</li>
+<li>Datumsangaben…
+<ul>
+<li>entfernen</li>
+<li>ändern in Angaben relativ zum Studienbeginn</li>
+</ul></li>
+<li>Freitext ändern</li>
+<li>Extremwerte und seltene Charakteristika entfernen</li>
+<li>Dokumentation der verwendeten Regeln ist essentiell</li>
+<li>Umfangreiches Methodenspektrum ist verfügbar, z.B.
+<ul>
+<li><a href="https://pharmasug.org/proceedings/2015/DS/PharmaSUG-2015-DS10.pdf">PHUSE group (2015)</a></li>
+<li><a href="https://support.sas.com/resources/papers/proceedings15/1884-2015.pdf">Nelson (2015)</a></li>
+</ul></li>
+</ul>
+</section>
+<section id="anonymisierung" class="level3">
+<h3 class="anchored" data-anchor-id="anonymisierung">Anonymisierung</h3>
+<p><a href="https://www.edpb.europa.eu/system/files_en?file=2026-09/edpb_guidelines_202602_anonymisation_v1_en_0.pdf">European Data Protection Board - Guidelines 02/2026 on Anonymisation</a></p>
+<p>Vorbereitung und Durchführung des Data Sharings ist mitunter mit erheblichem Ressourcenaufwand verbunden (s. <a href="https://doi.org/10.1186/s13063-017-2067-4">Tudur Smith et al., 2017</a>)</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Ressourcen für das Data Sharing können bereits bei der Beantragung von Fördermitteln mit berücksichtigt werden</p>
+</div>
+</div>
+</section>
+<section id="empfehlungen-zum-data-sharing" class="level3">
+<h3 class="anchored" data-anchor-id="empfehlungen-zum-data-sharing">Empfehlungen zum Data Sharing</h3>
+<ul>
+<li>Erstellung des Data Sharing Datenpakets
+<ul>
+<li>am Ende der Studie</li>
+<li>durch Studienpersonal</li>
+<li>als Standard-Arbeitsschritt in klinischen Studien</li>
+</ul></li>
+<li>Plan für Data Sharing
+<ul>
+<li>im Protokoll</li>
+<li>im Data Management Plan</li>
+</ul></li>
+<li>wo immer möglich: Veermeidung der Erhebung von identifizierenden Informationen</li>
+</ul>
+</section>
+<section id="data-sharing-plattformen" class="level3">
+<h3 class="anchored" data-anchor-id="data-sharing-plattformen">Data Sharing Plattformen</h3>
+<p>Verschiedene Initiativen, teilweise auch unter Beteiligung von Pharmaunternehmen. Eine unabhängige Non-Profit-Plattform ist <a href="https://vivli.org">Vivli</a></p>
+</section>
+<section id="fair-kriterien-des-data-sharings" class="level3">
+<h3 class="anchored" data-anchor-id="fair-kriterien-des-data-sharings">FAIR-Kriterien des Data-Sharings</h3>
+<p>Nach <a href="https://doi.org/10.1038/sdata.2016.18">Wilkinson 2016</a></p>
+<ul>
+<li>F: Findable</li>
+<li>A: Accessible</li>
+<li>I: Interoperable</li>
+<li>R: Reusable</li>
+</ul>
+<p>Ein Review hat verschiedenen Plattformen in Bezug auf die Anwendbarkeit der FAIR-Kriterien untersucht: <a href="https://doi.org/10.1007/s12553-023-00789-5">Guillot, P., Bøgsted, M. &amp; Vesteghem, C. FAIR sharing of health data: a systematic review of applicable solutions. Health Technol. 13, 869–882 (2023).</a></p>
+</section>
+</section>
+<section id="datenqualitätssicherung" class="level2">
+<h2 class="anchored" data-anchor-id="datenqualitätssicherung">Datenqualitätssicherung</h2>
+<section id="datenquellen" class="level3">
+<h3 class="anchored" data-anchor-id="datenquellen">Datenquellen</h3>
+<ul>
+<li><p>Source Data</p>
+<ul>
+<li>oft die Krankenakte</li>
+<li>Kann der CRF sein (muss dann aber im Prüfplan spezifiziert sein)</li>
+</ul></li>
+<li><p>Datenerfassung</p>
+<ul>
+<li>Aufnahme der Daten aus der Behandlungsakte in die Studiendatenbank</li>
+<li>Daten müssen zeitnah und akkurat erfasst werden (Datenintegrität)</li>
+</ul></li>
+<li><p>Datenpflege und -validierung</p></li>
+<li><p>aufwändiger Prozess, insbesondere bei Papierdokumentation</p></li>
+<li><p>Automatische Tests von Daten müssen vor Verwendung geplant, programmiert und validiert werden</p></li>
+<li><p>Nicht alle Prüfungen auf Konsistenz, Plausibilität und Korrektheit können im Moment der Dateneingabe erfolgen</p></li>
+<li><p>Standardisierung</p>
+<ul>
+<li>CDISC Standards and Controlled Terminology</li>
+<li>Daten müssen auswertbar und überprüfbar sein</li>
+<li>Programme zur Überprüfung sollten wiederverwertbar sein</li>
+<li>Die Daten sollten zwischen Studien vergleichbar sein</li>
+<li>Der Datenstandrad ist SDTM</li>
+</ul></li>
+<li><p>Derived Data</p>
+<ul>
+<li>Berechnung und Ableitung von Daten muss dokumentiert werden</li>
+<li>für übliche, häufige Ableitungen gibt es Standards: ADaM</li>
+<li>Typische Berechnungen: Medizinische Scores, Indices, Behandlungsdauern…</li>
+</ul></li>
+</ul>
+</section>
+<section id="prinzipien-der-datenerfassung" class="level3">
+<h3 class="anchored" data-anchor-id="prinzipien-der-datenerfassung">Prinzipien der Datenerfassung</h3>
+<section id="begründetheit" class="level4">
+<h4 class="anchored" data-anchor-id="begründetheit">Begründetheit</h4>
+<p>Die Datenerfassung soll Parameter erfassen, die für das medizinische Experiment benötigt werden. Eine zentrale Rolle spielt die DSGVO</p>
+</section>
+<section id="korrektheit" class="level4">
+<h4 class="anchored" data-anchor-id="korrektheit">Korrektheit</h4>
+<ul>
+<li>Maschinelle Auswertbarkeit</li>
+<li>wahrheitsgemäß und vollständig</li>
+</ul>
+</section>
+<section id="compliance-ich-e6-r3" class="level4">
+<h4 class="anchored" data-anchor-id="compliance-ich-e6-r3">Compliance ICH E6 (R3)</h4>
+<ul>
+<li>Fortlaufende Bewertung der Risiken einer Studie</li>
+<li>Steuerung von QS-Maßnahmen risikobasiert</li>
+</ul>
+</section>
+<section id="effizienz" class="level4">
+<h4 class="anchored" data-anchor-id="effizienz">Effizienz</h4>
+<ul>
+<li>Parallele Prozesse zur Verarbeitung der Daten</li>
+<li>Kein Zeitverzug für Kontrollfunktionen</li>
+<li>“Inspection Readiness”</li>
+</ul>
+</section>
+</section>
+<section id="verantwortlichkeiten" class="level3">
+<h3 class="anchored" data-anchor-id="verantwortlichkeiten">Verantwortlichkeiten</h3>
+<section id="prüfarzt" class="level4">
+<h4 class="anchored" data-anchor-id="prüfarzt">Prüfarzt</h4>
+<ul>
+<li>für die Korrektheit und Vollständigkeit der Studiendaten (ICH E6, 4.9)</li>
+<li>zeitnahe und akkurate Dokumentation der Studiendaten</li>
+<li>ist Eigentümer der Patientendaten auch über die Aufbewahrungsfrist.</li>
+</ul>
+</section>
+<section id="sponsor" class="level4">
+<h4 class="anchored" data-anchor-id="sponsor">Sponsor</h4>
+<ul>
+<li>Maßnahemen zur Qualitätssicherung</li>
+<li>fortlaufende Risikobewertung</li>
+</ul>
+</section>
+<section id="datenmanagement-sponsor-cro" class="level4">
+<h4 class="anchored" data-anchor-id="datenmanagement-sponsor-cro">Datenmanagement (Sponsor / CRO)</h4>
+<ul>
+<li>liefert die überprüfte und konsolidierte Studiendatenbank</li>
+<li>pflegt Daten und überwacht die Datenqualität</li>
+<li>überwacht und validiert Datentransfers</li>
+</ul>
+</section>
+</section>
+<section id="prozesse-sop" class="level3">
+<h3 class="anchored" data-anchor-id="prozesse-sop">Prozesse (SOP)</h3>
+<p>Standardprozesse im Datenmanagement sollten im Datenmanagementplan beschrieben werden:</p>
+<ul>
+<li>CRF-Erstellung
+<ul>
+<li>Design</li>
+<li>Review durch alle Stakeholder</li>
+<li>Qualitätskontrolle und Abnahme</li>
+</ul></li>
+<li>Datenmanagement
+<ul>
+<li>Darstellung des Datenflusses</li>
+<li>Datenqualität</li>
+<li>Datenbankschluss</li>
+</ul></li>
+<li>Datentransfers
+<ul>
+<li>Definition</li>
+<li>Planung</li>
+<li>Qualitätskontrolle</li>
+</ul></li>
+<li>Archivierung
+<ul>
+<li>Zeitpunkt</li>
+<li>Dauer</li>
+<li>Kontrolle</li>
+<li>Verfahren</li>
+</ul></li>
+</ul>
+</section>
+<section id="der-datenmanagementplan" class="level3">
+<h3 class="anchored" data-anchor-id="der-datenmanagementplan">Der Datenmanagementplan</h3>
+<p>Der Datenmanagementplan beschreibt Details zu CRF, Qualitätsvorgaben, Review-Prozesse, Datentransfers, Datenimport und Datenbankschluss.</p>
+</section>
+<section id="datentransfers" class="level3">
+<h3 class="anchored" data-anchor-id="datentransfers">Datentransfers</h3>
+<p><strong>Datenaustausch von externen Quellen planen:</strong></p>
+<ul>
+<li>Datenformate</li>
+<li>Häufigkeit</li>
+<li>Ort möglicher Datenänderung definieren</li>
+</ul>
+<p><strong>Datenaustausch testen:</strong></p>
+<ul>
+<li>verschiedene, auch extreme Parameter</li>
+<li>wiederholte, doppelte und korrigierte Datensätze</li>
+<li>Test dokumentieren</li>
+</ul>
+<p><strong>Transfer dokumentieren:</strong></p>
+<ul>
+<li>Importergebnisse</li>
+<li>Log-Files</li>
+<li>QA des Imports</li>
+</ul>
+</section>
+<section id="source-data-verification-sdv" class="level3">
+<h3 class="anchored" data-anchor-id="source-data-verification-sdv">Source Data Verification (SDV)</h3>
+<ul>
+<li>Aufgabe des klinschen Monitors</li>
+<li>Überprüfung der Verknüpfung der Studiendaten mit den realen Daten</li>
+<li>Qualitätssicherung beim ersten Medienbruch</li>
+</ul>
+<p>Heutzutage findet das Monitoring als sog. targeted SDV statt, d.h. dass nicht 100% der Daten überprüft werden, sondern nach einem vorab definierten, risikobasierten Monitoringplan.</p>
+</section>
+<section id="datenbankschluss" class="level3">
+<h3 class="anchored" data-anchor-id="datenbankschluss">Datenbankschluss</h3>
+<p>Der Datenbankschluss erfolgt nach Unterschrift des Prüfers und der Bestätigung aller im Datenmanagementplan beannten Stakeholder. Er muss dokumentiert werden und überführt die Datenbank in eine archivierbare, unveränderbare Version. <strong>Die Entblindung erfolgt erst nach Datenbankschluss.</strong></p>
+<p>In seamless study designs erfolgen häufig Interimsanalysen auf der Grundlage von sog. <em>interim snapshots</em>. Alternativ können innerhalb sog. <em>cascaded database</em> designs zu “Interimszeitpunkten” jeweils finale Datenbankabschlüsse erfolgen.</p>
+</section>
+</section>
+<section id="datenstandards" class="level2">
+<h2 class="anchored" data-anchor-id="datenstandards">Datenstandards</h2>
+<p>Als Datenstandard in Arzneimittelstudien hat sich der <a href="https://www.cdisc.org/standards">CDISC</a>-Standard durchgesetzt. Hier existieren verschiedene Substandards für unterschiedliche Teilbereiche.</p>
+<section id="cdash" class="level3">
+<h3 class="anchored" data-anchor-id="cdash">CDASH</h3>
+<p>CDAS ist ein Formatstandard und stellt sicher, dass Daten auf eine einheitliche Weise erhoben werden. Es ist eine lange Reihe von Variablen definiert, die häufig in CRFs vorkommen. Zur Definition gehören Variablenname, Label, Definition, Text im CRF, Hinweis zum SDTM-Mapping und ein Link zu einer Codeliste.</p>
+<p>Die CRF-Erstellung wird damit standardisiert.</p>
+<p><strong>Controlled Terminology</strong> hilft z.B. bei faktoriellen Variablen, die Level standardisiert zu benennen.</p>
+</section>
+<section id="sdtm" class="level3">
+<h3 class="anchored" data-anchor-id="sdtm">SDTM</h3>
+<p>SDTM ist ein Standard für die Organisation und Formatierung von Daten(sätzen). Dabei werden (sofern zuvor definiert) die CDASH-Variablen auf SDTM-Variablen und Datensätze gemapped.</p>
+<p>CDASH unterstützt eine einheitliche Datenerhebung und die Rückverfolgbarkeit der Daten bis in SDTM. Bei der Übertragung können Umformungen oder Ableitungen erforderlich sein.</p>
+</section>
+<section id="odm" class="level3">
+<h3 class="anchored" data-anchor-id="odm">ODM</h3>
+<p>ODM ist ein Standard zum Austausch sowohl von CRF-(Struktur)-Daten als auch erhobenen Werten. ODM enthält dabei auch AuditTrail- und Metadaten. Somit können via ODM komplette <em>CRF-Snapshots</em> exportiert und geteilt werden. Auch Archivversionen von abgeschlossenen Datenbanken können so gespeichert werden.</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div id="fig-CDISC" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-CDISC-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div>
+
+<pre class="mermaid mermaid-js" data-label="fig-CDISC">flowchart LR
+  A[CDASH&lt;br/&gt;Wie Daten erhoben werden] --&gt; B[EDC / Studiensystem&lt;br/&gt;Datenerfassung]
+  B &lt;--&gt; O[ODM&lt;br/&gt;Format zum Austausch&lt;br/&gt;klinischer Daten und Metadaten]
+  B --&gt; C[SDTM&lt;br/&gt;Struktur für die Einreichung]
+  C --&gt; D[ADaM&lt;br/&gt;Analysedatensätze]
+
+  classDef default fill:#C61826,stroke:#7a0119,color:#ffffff
+  class A,B,O,C,D default
+  linkStyle 0,1,2,3 stroke:#222222,stroke-width:2px
+</pre>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-CDISC-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Beziehung der verschiedenen Datenstandards zueinander
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="adam" class="level3">
+<h3 class="anchored" data-anchor-id="adam">ADaM</h3>
+<p>ADaM-Daten sind Tabellen, die optimiert sind für statsitische Analyse und Datenpräsentation. Es ist kein Audit Trail enthalten.</p>
+</section>
+</section>
+<section id="pharmakovigilanz" class="level2">
+<h2 class="anchored" data-anchor-id="pharmakovigilanz">Pharmakovigilanz</h2>
+<section id="maßnahmen-zum-schutz-vor-unmittelbarer-gefahr" class="level3">
+<h3 class="anchored" data-anchor-id="maßnahmen-zum-schutz-vor-unmittelbarer-gefahr">Maßnahmen zum Schutz vor unmittelbarer Gefahr</h3>
+<ul>
+<li>Unterbrechung der Studie: Wiederaufnahme nach Amendment / Wiederherstellung der Sicherheit</li>
+<li>Studienabbruch:
+<ul>
+<li>für einzelne Teilnehmer</li>
+<li>für ein Prüfzentrum</li>
+<li>gesamte Studie</li>
+</ul></li>
+<li>Entblindung
+<ul>
+<li>einzelne Teilnehmer</li>
+<li>alle Teilnehmer</li>
+</ul></li>
+</ul>
+</section>
+<section id="begriffe" class="level3">
+<h3 class="anchored" data-anchor-id="begriffe">Begriffe</h3>
+<section id="ae-adverse-event" class="level4">
+<h4 class="anchored" data-anchor-id="ae-adverse-event">AE: Adverse Event</h4>
+<p>Jedes <strong>medizinisch wichtige Ereignis</strong> nach Einnahme des Prüfpräparates. Das unerwünschte Ereignis muss <strong>nicht unbedingt in einem kausalen Zusammenhang</strong> mit der Behandlung stehen.</p>
+<p>Sonderfall AESI: Adverse Event of Special Interest. Diese AE sind (zumeist der Aufsichtsbehörde) meldepflichtig, wenn auch ohne gesetzliche Frist. AESI werden vorab im Genehmigungsprozess definiert.</p>
+</section>
+<section id="sae-serious-adverse-event" class="level4">
+<h4 class="anchored" data-anchor-id="sae-serious-adverse-event">SAE : Serious Adverse Event</h4>
+<ul>
+<li>Tod</li>
+<li>Unmittelbare Lebensbedrohung</li>
+<li>neue oder verlängerte Hospitalisierung: hierbei aber nur, wenn die stationäre Aufnahme <em>medizinisch notwendig</em> war</li>
+<li>bleibende Behinderung / Invalidität</li>
+<li>kongenitale Anomalie</li>
+<li>medizinisch hochrelevant</li>
+</ul>
+<p>Die Intensität des SAE muss ärztlich beurteilt werden:</p>
+<ul>
+<li>Grad 1: mild</li>
+<li>Grad 2: moderat</li>
+<li>Grad 3: schwer</li>
+<li>Grad 4: lebensbedrohlich</li>
+<li>Grad 5: Tod</li>
+</ul>
+<p>Die Meldefrist für die Initialmeldung (<em>Wer</em> meldet <em>wen</em> mit <em>welchem Event</em> seit <em>wann</em>?) beträgt 24 Stunden.</p>
+</section>
+<section id="sar-serious-adverse-reaction" class="level4">
+<h4 class="anchored" data-anchor-id="sar-serious-adverse-reaction">SAR: Serious Adverse Reaction</h4>
+<p>Schwerwiegende Arzneimittel<strong>wirkung</strong>, d.h. es wird ein kausaler Zusammenhang mit der Prüfmedikation gesehen.</p>
+<div class="columns">
+<div class="column">
+<p>Positive Kausalität:</p>
+<ul>
+<li>definitely related</li>
+<li>probably related</li>
+<li>possibly related</li>
+<li>not assessable</li>
+</ul>
+</div><div class="column">
+<p>Negative Kausalität:</p>
+<ul>
+<li>unlikely related</li>
+<li>not related</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="susar-suspected-unexpected-serious-adverse-reaction" class="level4">
+<h4 class="anchored" data-anchor-id="susar-suspected-unexpected-serious-adverse-reaction">SUSAR: Suspected Unexpected Serious Adverse Reaction</h4>
+<p>Unerwartet bedeutet in diesem Zusammenhang, dass eine unerwünschte Wirkung entweder neu oder in neuer Intensität aufgetreten ist. Diese Einschätzung ist Aufgabe des Sponsors. Die Meldefrist and die Behörden. ist 7 Tage bei Grad 4 und 5 sowie 14 Tage bei Grad 1-3.</p>
+</section>
+<section id="special-situations" class="level4">
+<h4 class="anchored" data-anchor-id="special-situations">Special Situations</h4>
+<p>Special Situations sind nicht regulierte Events während einer klinischen Prüfung, die aus Gründen der Pharmakovigilanz dennoch gemeldet werden sollten (z.B. Schwnagerschaft)</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-safety-terms-pharma" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Verschachtelte Kreise: AE enthält SAE, SAE enthält SAR, SAR enthält SUSAR">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-safety-terms-pharma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="datenmanagement1_files/figure-html/fig-safety-terms-pharma-1.png" class="img-fluid figure-img" alt="Verschachtelte Kreise: AE enthält SAE, SAE enthält SAR, SAR enthält SUSAR" width="480">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-safety-terms-pharma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Beziehung zwischen AE, SAE, SAR und SUSAR
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="special-situations-1" class="level4">
+<h4 class="anchored" data-anchor-id="special-situations-1">Special Situations</h4>
+<p>Special Situations sind nicht regulierte Events während einer klinischen Prüfung, die aus Gründen der Pharmakovigilanz dennoch gemeldet werden sollten (z.B. Schwnagerschaft)</p>
+</section>
+<section id="serious-breaches" class="level4">
+<h4 class="anchored" data-anchor-id="serious-breaches">Serious Breaches</h4>
+<p>Ein <em>schwerwiegender Verstoß</em>, durch den die Sicherheit oder die Rechte eines Teilnehmers oder die Belastbarkeit der Studien wahrscheinlich erheblich beeinträchtigt werden. Ein solcher Verstoß muss vom Sponsor unmittelbar an die Behörden gemeldet werden und werden nach Assessment durch die Behörden veröffentlicht.</p>
+</section>
+</section>
+</section>
+<section id="devicevigilanz" class="level2">
+<h2 class="anchored" data-anchor-id="devicevigilanz">Devicevigilanz</h2>
+<p>Die Bestimmungen zur Devicevigilanz sind geregelt in der <strong>Medizinprodukte-Anwendermelde- und Informationsverordnung</strong> sowie <strong>DIN EN ISO 14155:2020</strong>.</p>
+<section id="begriffe-1" class="level3">
+<h3 class="anchored" data-anchor-id="begriffe-1">Begriffe</h3>
+<p>Analog zur Pharmakovigilanz werden ähnliche Begriffe auch für die Devicevigilanz verwendet (Adverse Device Effect, Serious Adverse Device Effect, Unanticipated Serious Adverse Device Effect).</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-safety-terms-device" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Verschachtelte Kreise: AE enthält SAE, SAE enthält SADE, SADE enthält USADE">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-safety-terms-device-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="datenmanagement1_files/figure-html/fig-safety-terms-device-1.png" class="img-fluid figure-img" alt="Verschachtelte Kreise: AE enthält SAE, SAE enthält SADE, SADE enthält USADE" width="480">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-safety-terms-device-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Beziehung zwischen AE/ADE, SAE, SADE und USADE
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="weitere-begriffe" class="level3">
+<h3 class="anchored" data-anchor-id="weitere-begriffe">weitere Begriffe</h3>
+<section id="produktmangel-device-deficiency" class="level4">
+<h4 class="anchored" data-anchor-id="produktmangel-device-deficiency">Produktmangel (Device Deficiency)</h4>
+<p>Unzulänglichkeit bezüglich</p>
+<ul>
+<li>Identifizierung</li>
+<li>Qualität</li>
+<li>Haltbarkeit</li>
+<li>Zuverlässigkeit</li>
+<li>Sicherheit und Leistung eines Prüfprodukts einschließlich Fehlfunktionen</li>
+<li>Anwendungsfehlern oder</li>
+<li>der vom Hersteller bereitgestellten Informationen</li>
+</ul>
+</section>
+<section id="fehlfunktion" class="level4">
+<h4 class="anchored" data-anchor-id="fehlfunktion">Fehlfunktion</h4>
+<p>Versagen eines Prüfproduktes auf die vorgesehene Weise zu funktionieren, wenn es in Übereinstimmung mit der Bedienungsanweisung oder dem Prüfplan verwendet wird.</p>
+</section>
+<section id="benutzungsfehler" class="level4">
+<h4 class="anchored" data-anchor-id="benutzungsfehler">Benutzungsfehler</h4>
+<p>Handlung oder Unterlassung einer Handlung, die eine andere Reaktion des Medizinprodukts bewirkt als vom Hersteller beabsichtigt.</p>
+</section>
+<section id="vorkommnis" class="level4">
+<h4 class="anchored" data-anchor-id="vorkommnis">Vorkommnis</h4>
+<p>Fehlfunktion oder Verschlechterung der Eigenschaften des Produkts, <strong>nachdem die Markteinführung (inkl. CE) bereits erfolgt ist</strong>.</p>
+</section>
+</section>
+<section id="meldepflichten" class="level3">
+<h3 class="anchored" data-anchor-id="meldepflichten">Meldepflichten</h3>
+<p>Der Prüfer meldet jedes SAE unverzüglich (max 3 Kalendertage) nach Bekanntwerden an den Sponsor. In Bezug auf die Beurteilung des Kausalzusammenhangs muss eine separate Beurteilung durchgeführt werden, jeweils für</p>
+<ul>
+<li>die medizinische Prozedur,</li>
+<li>das Medizinprodukt und</li>
+<li>sonstiges (studienspezifisch, z.B. Arzneimittel)</li>
+</ul>
 
 
 </section>
@@ -910,6 +1412,9 @@ ul.task-list li input[type="checkbox"] {
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
+<script>
+    new Snowflakes();
+</script>
 
 
 
