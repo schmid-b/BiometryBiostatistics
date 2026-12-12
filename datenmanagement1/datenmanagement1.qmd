@@ -688,3 +688,172 @@ Der Prüfer meldet jedes SAE unverzüglich (max. 3 Kalendertage) nach Bekanntwer
 * die medizinische Prozedur,
 * das Medizinprodukt und
 * sonstiges (studienspezifisch, z.B. Arzneimittel)
+
+
+## Datenbanken
+
+Datenbanken sind in der Lage, Daten...
+
+* konsistent zu speichern
+* gezielt abzufragen
+* auf erlaubte Werte und Beziehungen zu prüfen
+* gemeinsam und nachvollziehbar zu verwalten
+
+### Begriffsklärung
+
+#### Daten
+
+Aufgezeichnete Werte oder Beobachtungen, z.B. Messwerte mit Einheit und Messzeitpunkt.
+
+#### Datenbank
+
+organisierte Sammlung zusammengehöriger Daten, die strukturiert gespeichert und abgefragt werden kann
+
+#### DBMS
+
+Datenbankmanagementsystem; Software zum Definieren, Speichern, Abfragen und Verwalten einer Datenbank
+
+#### Modelle von Datenbanken
+
+* Hierarchisch: Daten sind baumartig organisiert
+* Netzwerkstrukturen: Datensätze können über meherere Beziehungen verknüpft sein. Die Struktur ist flexibler, aber komplex zu navigieren.
+* Relationales Modell: Daten werden in Tabellen organisiert und über Schlüssel verbunden, klassisch: SQL
+* NoSQL: "not only SQL"; umfasst verschieden Modelle, z.B.:
+  + dokumentenorientierte Datenbanken
+  + Key-Value-Speicher
+  + Wide-Column Systeme
+  + Graphdatenbanken
+
+
+### Datenbank-Management-Systeme (DBMS)
+
+Ein DBMS unterstützt bei:
+
+* Definition von Tabellen, Datentypen und Beziehungen
+* Speichern, Ändern und Abfragen von Daten
+* Integritätsregeln, etwa eindeutige Schlüssel
+* Verwaltung paralleler Zugriffe
+* Zugriffskontrolle und Sicherung der Daten
+* Wiederherstellung nach Fehlern
+
+Die Datenbank enthält die Daten. Das DBMS ist die Software, die deren Verwaltung ermöglicht.
+
+### Relationale Datenbanken
+
+#### Relationale Grundbegriffe
+
+* Relation: mathematisches Konzept, das in der Praxis meist als Tabelle dargestellt wird
+* Tupel: eine Zeile beziehungsweise ein Datensatz
+* Attribut: eine Spalte bzw. ein Merkmal
+* Primärschlüssel: identifiziert ein Tupel eindeutig
+* Fremdschlüssel: verweist auf einen Schlüssel in einer anderen Relation
+
+#### Relationale Algebra
+
+Die relationale Algebra beschreibt Operationen auf Relationen (Tabellen). Sie bildet eine konzeptionelle Grundlage für relationale Abfragen:
+
+* Das Ergebnis einer Operation ist wieder eine Relation
+* Operationen lassen sich kombinieren
+* SQL beschreibt meist, *was* abgefragt werden soll. Das DBMS entscheidet, *wie* es ausgeführt wird
+
+**Auswahl**: Zeilen anhand einer Bedingung filtern
+
+$$ {}_{\sigma_{gruppe = 'A'}}(Teilnehmende)  $$
+**Projektion**: bestimmte Spalten auswählen
+
+$$ {}_{\pi_{participant_id, gruppe}}(Teilnehmende) $$
+
+```sql
+SELECT participant_id, gruppe
+FROM Teilnehmende
+WHERE gruppe = 'A';
+```
+
+Ein **Join** kombiniert passende Zeilen aus zwei Relationen:
+
+$$ Visiten \bowtie {}_{v.participant_id = p.participant.id} Teilnehmende $$
+
+```sql
+SELECT v.visit_id, p.gruppe
+FROM Visiten AS v
+JOIN Teilnehmende AS p
+  ON v.participant_id = p.participant_id;
+
+```
+
+### Entitiy-Relationship-Modelle
+
+Ein ER-Modell beschreibt:
+
+* **Entitäten**: Dinge oder Objekte, über die Daten gespeichert werden; z.B. Person, Visite oder Laborwert
+* **Attribute**: Eigenschaften einer Entität; z.B. Datum oder Messwert
+* **Beziehungen**: Verknüpfungen zwischen Entitäten
+* **Kardinalitäten**: wie viele Instanzen beteiligt sein können
+
+Kardinalitäten werden mittels Martin-Notation (engl. Crow's Foot) dargestellt
+
+```{mermaid}
+erDiagram
+    direction LR
+    A ||--|| B : "exactly one"
+    C |o--o| D : "optional one (zero or one)"
+    E ||--|{ F : "one or many"
+    G ||--o{ H : "optional many (zero or many)"
+```
+
+
+#### ER-Modell in Martin-Notation: Person und Visite
+
+```{mermaid}
+erDiagram
+    direction LR
+    Teilnehmende ||--o{ Visite : hat
+```
+
+* Eine teilnehmende Person hat mindestens eine Visite
+* Jede Visite gehört genau einer teilnehmenden Person
+
+#### Übung: Tabellen entwerfen
+
+::: {.callout-note}
+Eine Studie erhebt bei jeder Visite:
+
+* Datum und Visitenzeitpunkt
+* BLutdruck
+* CRP und Hämoglobin
+* unerwünschte Ereignisse
+
+1. Welche Tabellen benötigen Sie?
+2. Was stellt eine Zeile je Tabelle dar?
+3. Welche Spalten sind Schlüssel?
+4. Welche Beziehungen bestehen?
+
+:::
+
+1.
+
+
+| Teilnehmer | Datum Visite1 | Datum Visite 1 |
+|------------|---------------|----------------|  
+|...         |...            |...             |
+
+: Eine Tabelle für Teilnehmer:innen und alle deren Visiten
+
+zusätzlich wird pro Visite eine weitere Tabelle benötigt:
+
+| Teilnehmer | Blutdruck     | CRP            | Hämoglobin | AE |
+|------------|---------------|----------------|------------|----|  
+|...         |...            |...             |...         |... |
+
+: Eine Tabelle die Messungen pro Visite
+
+
+4.
+
+```{mermaid}
+erDiagram
+    direction LR
+    teilnehmende ||--o{ visiten : hat
+    visiten ||--|{ messungen : hat
+    visiten ||--o{ ereignisse : hat
+```

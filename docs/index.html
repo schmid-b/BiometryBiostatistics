@@ -310,6 +310,13 @@ window.Quarto = {
   <li><a href="#weitere-begriffe" id="toc-weitere-begriffe" class="nav-link" data-scroll-target="#weitere-begriffe">weitere Begriffe</a></li>
   <li><a href="#meldepflichten" id="toc-meldepflichten" class="nav-link" data-scroll-target="#meldepflichten">Meldepflichten</a></li>
   </ul></li>
+  <li><a href="#datenbanken" id="toc-datenbanken" class="nav-link" data-scroll-target="#datenbanken">Datenbanken</a>
+  <ul class="collapse">
+  <li><a href="#begriffsklärung" id="toc-begriffsklärung" class="nav-link" data-scroll-target="#begriffsklärung">Begriffsklärung</a></li>
+  <li><a href="#datenbank-management-systeme-dbms" id="toc-datenbank-management-systeme-dbms" class="nav-link" data-scroll-target="#datenbank-management-systeme-dbms">Datenbank-Management-Systeme (DBMS)</a></li>
+  <li><a href="#relationale-datenbanken" id="toc-relationale-datenbanken" class="nav-link" data-scroll-target="#relationale-datenbanken">Relationale Datenbanken</a></li>
+  <li><a href="#entitiy-relationship-modelle" id="toc-entitiy-relationship-modelle" class="nav-link" data-scroll-target="#entitiy-relationship-modelle">Entitiy-Relationship-Modelle</a></li>
+  </ul></li>
   </ul></li>
   </ul>
 </nav>
@@ -2616,7 +2623,7 @@ Figure&nbsp;2: Beziehung zwischen AE, SAE, SAR und SUSAR
 </section>
 <section id="special-situations-1" class="level4">
 <h4 class="anchored" data-anchor-id="special-situations-1">Special Situations</h4>
-<p>Special Situations sind nicht regulierte Events während einer klinischen Prüfung, die aus Gründen der Pharmakovigilanz dennoch gemeldet werden sollten (z.B. Schwnagerschaft)</p>
+<p>Special Situations sind nicht regulierte Events während einer klinischen Prüfung, die aus Gründen der Pharmakovigilanz dennoch gemeldet werden sollten (z.B. Schwangerschaft)</p>
 </section>
 <section id="serious-breaches" class="level4">
 <h4 class="anchored" data-anchor-id="serious-breaches">Serious Breaches</h4>
@@ -2675,14 +2682,242 @@ Figure&nbsp;3: Beziehung zwischen AE/ADE, SAE, SADE und USADE
 </section>
 <section id="meldepflichten" class="level3">
 <h3 class="anchored" data-anchor-id="meldepflichten">Meldepflichten</h3>
-<p>Der Prüfer meldet jedes SAE unverzüglich (max 3 Kalendertage) nach Bekanntwerden an den Sponsor. In Bezug auf die Beurteilung des Kausalzusammenhangs muss eine separate Beurteilung durchgeführt werden, jeweils für</p>
+<p>Der Prüfer meldet jedes SAE unverzüglich (max. 3 Kalendertage) nach Bekanntwerden an den Sponsor. In Bezug auf die Beurteilung des Kausalzusammenhangs muss eine separate Beurteilung durchgeführt werden, jeweils für:</p>
 <ul>
 <li>die medizinische Prozedur,</li>
 <li>das Medizinprodukt und</li>
 <li>sonstiges (studienspezifisch, z.B. Arzneimittel)</li>
 </ul>
+</section>
+</section>
+<section id="datenbanken" class="level2">
+<h2 class="anchored" data-anchor-id="datenbanken">Datenbanken</h2>
+<p>Datenbanken sind in der Lage, Daten…</p>
+<ul>
+<li>konsistent zu speichern</li>
+<li>gezielt abzufragen</li>
+<li>auf erlaubte Werte und Beziehungen zu prüfen</li>
+<li>gemeinsam und nachvollziehbar zu verwalten</li>
+</ul>
+<section id="begriffsklärung" class="level3">
+<h3 class="anchored" data-anchor-id="begriffsklärung">Begriffsklärung</h3>
+<section id="daten" class="level4">
+<h4 class="anchored" data-anchor-id="daten">Daten</h4>
+<p>Aufgezeichnete Werte oder Beobachtungen, z.B. Messwerte mit Einheit und Messzeitpunkt.</p>
+</section>
+<section id="datenbank" class="level4">
+<h4 class="anchored" data-anchor-id="datenbank">Datenbank</h4>
+<p>organisierte Sammlung zusammengehöriger Daten, die strukturiert gespeichert und abgefragt werden kann</p>
+</section>
+<section id="dbms" class="level4">
+<h4 class="anchored" data-anchor-id="dbms">DBMS</h4>
+<p>Datenbankmanagementsystem; Software zum Definieren, Speichern, Abfragen und Verwalten einer Datenbank</p>
+</section>
+<section id="modelle-von-datenbanken" class="level4">
+<h4 class="anchored" data-anchor-id="modelle-von-datenbanken">Modelle von Datenbanken</h4>
+<ul>
+<li>Hierarchisch: Daten sind baumartig organisiert</li>
+<li>Netzwerkstrukturen: Datensätze können über meherere Beziehungen verknüpft sein. Die Struktur ist flexibler, aber komplex zu navigieren.</li>
+<li>Relationales Modell: Daten werden in Tabellen organisiert und über Schlüssel verbunden, klassisch: SQL</li>
+<li>NoSQL: “not only SQL”; umfasst verschieden Modelle, z.B.:
+<ul>
+<li>dokumentenorientierte Datenbanken</li>
+<li>Key-Value-Speicher</li>
+<li>Wide-Column Systeme</li>
+<li>Graphdatenbanken</li>
+</ul></li>
+</ul>
+</section>
+</section>
+<section id="datenbank-management-systeme-dbms" class="level3">
+<h3 class="anchored" data-anchor-id="datenbank-management-systeme-dbms">Datenbank-Management-Systeme (DBMS)</h3>
+<p>Ein DBMS unterstützt bei:</p>
+<ul>
+<li>Definition von Tabellen, Datentypen und Beziehungen</li>
+<li>Speichern, Ändern und Abfragen von Daten</li>
+<li>Integritätsregeln, etwa eindeutige Schlüssel</li>
+<li>Verwaltung paralleler Zugriffe</li>
+<li>Zugriffskontrolle und Sicherung der Daten</li>
+<li>Wiederherstellung nach Fehlern</li>
+</ul>
+<p>Die Datenbank enthält die Daten. Das DBMS ist die Software, die deren Verwaltung ermöglicht.</p>
+</section>
+<section id="relationale-datenbanken" class="level3">
+<h3 class="anchored" data-anchor-id="relationale-datenbanken">Relationale Datenbanken</h3>
+<section id="relationale-grundbegriffe" class="level4">
+<h4 class="anchored" data-anchor-id="relationale-grundbegriffe">Relationale Grundbegriffe</h4>
+<ul>
+<li>Relation: mathematisches Konzept, das in der Praxis meist als Tabelle dargestellt wird</li>
+<li>Tupel: eine Zeile beziehungsweise ein Datensatz</li>
+<li>Attribut: eine Spalte bzw. ein Merkmal</li>
+<li>Primärschlüssel: identifiziert ein Tupel eindeutig</li>
+<li>Fremdschlüssel: verweist auf einen Schlüssel in einer anderen Relation</li>
+</ul>
+</section>
+<section id="relationale-algebra" class="level4">
+<h4 class="anchored" data-anchor-id="relationale-algebra">Relationale Algebra</h4>
+<p>Die relationale Algebra beschreibt Operationen auf Relationen (Tabellen). Sie bildet eine konzeptionelle Grundlage für relationale Abfragen:</p>
+<ul>
+<li>Das Ergebnis einer Operation ist wieder eine Relation</li>
+<li>Operationen lassen sich kombinieren</li>
+<li>SQL beschreibt meist, <em>was</em> abgefragt werden soll. Das DBMS entscheidet, <em>wie</em> es ausgeführt wird</li>
+</ul>
+<p><strong>Auswahl</strong>: Zeilen anhand einer Bedingung filtern</p>
+<p><span class="math display">\[ {}_{\sigma_{gruppe = 'A'}}(Teilnehmende)  \]</span> <strong>Projektion</strong>: bestimmte Spalten auswählen</p>
+<p><span class="math display">\[ {}_{\pi_{participant_id, gruppe}}(Teilnehmende) \]</span></p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb101"><pre class="sourceCode sql code-with-copy"><code class="sourceCode sql"><span id="cb101-1"><a href="#cb101-1" aria-hidden="true" tabindex="-1"></a><span class="kw">SELECT</span> participant_id, gruppe</span>
+<span id="cb101-2"><a href="#cb101-2" aria-hidden="true" tabindex="-1"></a><span class="kw">FROM</span> Teilnehmende</span>
+<span id="cb101-3"><a href="#cb101-3" aria-hidden="true" tabindex="-1"></a><span class="kw">WHERE</span> gruppe <span class="op">=</span> <span class="st">'A'</span>;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Ein <strong>Join</strong> kombiniert passende Zeilen aus zwei Relationen:</p>
+<p><span class="math display">\[ Visiten \bowtie {}_{v.participant_id = p.participant.id} Teilnehmende \]</span></p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb102"><pre class="sourceCode sql code-with-copy"><code class="sourceCode sql"><span id="cb102-1"><a href="#cb102-1" aria-hidden="true" tabindex="-1"></a><span class="kw">SELECT</span> v.visit_id, p.gruppe</span>
+<span id="cb102-2"><a href="#cb102-2" aria-hidden="true" tabindex="-1"></a><span class="kw">FROM</span> Visiten <span class="kw">AS</span> v</span>
+<span id="cb102-3"><a href="#cb102-3" aria-hidden="true" tabindex="-1"></a><span class="kw">JOIN</span> Teilnehmende <span class="kw">AS</span> p</span>
+<span id="cb102-4"><a href="#cb102-4" aria-hidden="true" tabindex="-1"></a>  <span class="kw">ON</span> v.participant_id <span class="op">=</span> p.participant_id;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+</section>
+<section id="entitiy-relationship-modelle" class="level3">
+<h3 class="anchored" data-anchor-id="entitiy-relationship-modelle">Entitiy-Relationship-Modelle</h3>
+<p>Ein ER-Modell beschreibt:</p>
+<ul>
+<li><strong>Entitäten</strong>: Dinge oder Objekte, über die Daten gespeichert werden; z.B. Person, Visite oder Laborwert</li>
+<li><strong>Attribute</strong>: Eigenschaften einer Entität; z.B. Datum oder Messwert</li>
+<li><strong>Beziehungen</strong>: Verknüpfungen zwischen Entitäten</li>
+<li><strong>Kardinalitäten</strong>: wie viele Instanzen beteiligt sein können</li>
+</ul>
+<p>Kardinalitäten werden mittels Martin-Notation (engl. Crow’s Foot) dargestellt</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">erDiagram
+    direction LR
+    A ||--|| B : "exactly one"
+    C |o--o| D : "optional one (zero or one)"
+    E ||--|{ F : "one or many"
+    G ||--o{ H : "optional many (zero or many)"
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<section id="er-modell-in-martin-notation-person-und-visite" class="level4">
+<h4 class="anchored" data-anchor-id="er-modell-in-martin-notation-person-und-visite">ER-Modell in Martin-Notation: Person und Visite</h4>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">erDiagram
+    direction LR
+    Teilnehmende ||--o{ Visite : hat
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<ul>
+<li>Eine teilnehmende Person hat mindestens eine Visite</li>
+<li>Jede Visite gehört genau einer teilnehmenden Person</li>
+</ul>
+</section>
+<section id="übung-tabellen-entwerfen" class="level4">
+<h4 class="anchored" data-anchor-id="übung-tabellen-entwerfen">Übung: Tabellen entwerfen</h4>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Eine Studie erhebt bei jeder Visite:</p>
+<ul>
+<li>Datum und Visitenzeitpunkt</li>
+<li>BLutdruck</li>
+<li>CRP und Hämoglobin</li>
+<li>unerwünschte Ereignisse</li>
+</ul>
+<ol type="1">
+<li>Welche Tabellen benötigen Sie?</li>
+<li>Was stellt eine Zeile je Tabelle dar?</li>
+<li>Welche Spalten sind Schlüssel?</li>
+<li>Welche Beziehungen bestehen?</li>
+</ol>
+</div>
+</div>
+<ol type="1">
+<li></li>
+</ol>
+<table class="caption-top table">
+<caption>Eine Tabelle für Teilnehmer:innen und alle deren Visiten</caption>
+<thead>
+<tr class="header">
+<th>Teilnehmer</th>
+<th>Datum Visite1</th>
+<th>Datum Visite 1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>…</td>
+<td>…</td>
+<td>…</td>
+</tr>
+</tbody>
+</table>
+<p>zusätzlich wird pro Visite eine weitere Tabelle benötigt:</p>
+<table class="caption-top table">
+<caption>Eine Tabelle die Messungen pro Visite</caption>
+<thead>
+<tr class="header">
+<th>Teilnehmer</th>
+<th>Blutdruck</th>
+<th>CRP</th>
+<th>Hämoglobin</th>
+<th>AE</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>…</td>
+<td>…</td>
+<td>…</td>
+<td>…</td>
+<td>…</td>
+</tr>
+</tbody>
+</table>
+<ol start="4" type="1">
+<li></li>
+</ol>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">erDiagram
+    direction LR
+    teilnehmende ||--o{ visiten : hat
+    visiten ||--|{ messungen : hat
+    visiten ||--o{ ereignisse : hat
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
 
 
+</section>
 </section>
 </section>
 </section>
